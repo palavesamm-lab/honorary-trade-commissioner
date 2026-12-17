@@ -1,0 +1,1829 @@
+
+/* =====================================================
+   TRADE & RELATIONS SECTION
+   Complete Responsive CSS
+===================================================== */
+.trade-eyebrow i {
+    display: none;
+}
+.trade-relations-section {
+    position: relative;
+    width: 100%;
+    padding: 65px 4% 75px;
+    background: #ffffff;
+    overflow: hidden;
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+    isolation: isolate;
+}
+
+.trade-relations-section *,
+.trade-relations-section *::before,
+.trade-relations-section *::after {
+    box-sizing: border-box;
+}
+
+.trade-container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+}
+
+
+/* =====================================================
+   TOP CARD GRID
+===================================================== */
+
+.trade-card-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr 1fr;
+    grid-template-rows: repeat(2, 250px);
+    gap: 18px;
+    width: 100%;
+}
+
+
+/* =====================================================
+   FEATURE CARD
+===================================================== */
+
+.trade-feature-card {
+    position: relative;
+    display: block;
+    grid-column: 1;
+    grid-row: 1 / 3;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 26px;
+    text-decoration: none;
+    isolation: isolate;
+    background: #10233f;
+}
+
+.trade-feature-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.65s ease;
+}
+
+.trade-feature-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to top,
+        rgba(5, 15, 32, 0.88) 0%,
+        rgba(5, 15, 32, 0.30) 42%,
+        transparent 75%
+    );
+}
+
+.trade-feature-content {
+    position: absolute;
+    left: 35px;
+    bottom: 35px;
+    z-index: 2;
+    max-width: calc(100% - 120px);
+}
+
+.trade-feature-content h2 {
+    margin: 0;
+    color: #ffffff;
+    font-size: clamp(27px, 2.5vw, 43px);
+    line-height: 1.12;
+    font-weight: 700;
+}
+
+.trade-feature-arrow {
+    position: absolute;
+    right: 25px;
+    bottom: 25px;
+    z-index: 3;
+    width: 62px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: #b5092b;
+    color: #ffffff;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.trade-feature-arrow svg {
+    width: 27px;
+    height: 27px;
+}
+
+
+/* =====================================================
+   SMALL CARDS
+===================================================== */
+
+.trade-small-card {
+    position: relative;
+    display: block;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+    border: 1px solid #e4e5e9;
+    border-radius: 23px;
+    background: #f7f8fa;
+    text-decoration: none;
+    isolation: isolate;
+}
+
+.trade-small-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.65s ease;
+}
+
+.trade-small-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(255,255,255,0.98) 0%,
+        rgba(255,255,255,0.94) 39%,
+        rgba(255,255,255,0.65) 61%,
+        rgba(255,255,255,0.05) 100%
+    );
+}
+
+.trade-card-content {
+    position: relative;
+    z-index: 2;
+    width: 65%;
+    height: 100%;
+    padding: 24px 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.trade-icon {
+    width: 43px;
+    height: 43px;
+    margin-bottom: 10px;
+    color: #a80b2d;
+    flex-shrink: 0;
+}
+
+.trade-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.trade-card-content h3 {
+    margin: 0 0 10px;
+    color: #10233f;
+    font-size: clamp(19px, 1.5vw, 25px);
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.trade-card-content p {
+    margin: 0;
+    max-width: 230px;
+    color: #303744;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+
+/* =====================================================
+   BOTTOM CONTENT
+===================================================== */
+
+.trade-bottom-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(420px, 0.9fr);
+    align-items: center;
+    gap: 45px;
+    width: 100%;
+    margin-top: 48px;
+}
+
+.trade-bottom-heading {
+    width: 100%;
+    min-width: 0;
+    padding: 0 15px;
+}
+
+
+/* Eyebrow */
+
+.trade-eyebrow {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 22px;
+    width: 100%;
+    margin: 0 0 22px;
+}
+
+.trade-eyebrow span {
+    display: inline-block;
+    flex: 0 0 auto;
+    white-space: nowrap;
+    color: #10233f;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    line-height: 1.4;
+}
+
+
+
+/* Bottom heading */
+
+.trade-bottom-heading h2 {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 760px;
+    margin: 0;
+    padding: 0;
+    color: #10233f;
+    font-size: clamp(30px, 3vw, 48px);
+    font-weight: 750;
+    line-height: 1.2;
+    overflow-wrap: normal;
+}
+
+.trade-bottom-heading h2 span {
+    color: #a80b2d;
+}
+
+
+/* =====================================================
+   STAY UPDATED CTA
+===================================================== */
+
+.trade-update-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 145px;
+    padding: 25px 28px;
+
+    border-radius: 22px;
+    background: linear-gradient(110deg, #a9002d, #bd082c);
+
+    color: #ffffff;
+    text-decoration: none;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.trade-update-icon {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+}
+
+.trade-update-icon svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.trade-update-text {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.trade-update-text h3 {
+    margin: 0 0 8px;
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.trade-update-text p {
+    margin: 0;
+    max-width: 320px;
+    color: rgba(255,255,255,0.95);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.trade-update-arrow {
+    flex: 0 0 58px;
+    width: 58px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+    color: #a9002d;
+    border-radius: 13px;
+
+    transition: transform 0.3s ease;
+}
+
+.trade-update-arrow svg {
+    width: 25px;
+    height: 25px;
+}
+
+
+/* =====================================================
+   HOVER INTERACTIONS
+===================================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    .trade-feature-card:hover img,
+    .trade-small-card:hover img {
+        transform: scale(1.055);
+    }
+
+    .trade-feature-card:hover .trade-feature-arrow {
+        transform: translateX(5px);
+        background: #d00b36;
+    }
+
+    .trade-small-card:hover {
+        border-color: #c8a0aa;
+    }
+
+    .trade-update-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 15px 35px rgba(105, 0, 28, 0.16);
+    }
+
+    .trade-update-card:hover .trade-update-arrow {
+        transform: translateX(5px);
+    }
+}
+
+
+/* =====================================================
+   REVEAL ANIMATION
+===================================================== */
+
+.trade-relations-section .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition:
+        opacity 0.7s ease,
+        transform 0.7s ease;
+}
+
+.trade-relations-section .reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =====================================================
+   LAPTOP RESPONSIVE
+===================================================== */
+
+@media (max-width: 1200px) {
+
+    .trade-relations-section {
+        padding: 55px 3% 65px;
+    }
+
+    .trade-card-grid {
+        grid-template-rows: repeat(2, 220px);
+        gap: 15px;
+    }
+
+    .trade-card-content {
+        padding: 20px;
+        width: 72%;
+    }
+
+    .trade-feature-content {
+        left: 25px;
+        bottom: 28px;
+    }
+
+    .trade-feature-arrow {
+        width: 52px;
+        height: 52px;
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .trade-bottom-content {
+        grid-template-columns: minmax(0, 1.1fr) minmax(360px, 0.9fr);
+        gap: 28px;
+    }
+
+    .trade-bottom-heading h2 {
+        font-size: 36px;
+    }
+
+    .trade-update-card {
+        padding: 22px;
+        gap: 16px;
+    }
+
+    .trade-update-text h3 {
+        font-size: 21px;
+    }
+}
+
+
+/* =====================================================
+   TABLET RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .trade-relations-section {
+        padding: 45px 4% 55px;
+    }
+
+    .trade-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .trade-feature-card {
+        grid-column: 1 / -1;
+        grid-row: auto;
+        min-height: 340px;
+    }
+
+    .trade-small-card {
+        min-height: 220px;
+    }
+
+    .trade-bottom-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        margin-top: 40px;
+    }
+
+    .trade-bottom-heading {
+        padding: 0;
+    }
+
+    .trade-bottom-heading h2 {
+        max-width: 750px;
+        font-size: clamp(32px, 5vw, 43px);
+    }
+
+    .trade-update-card {
+        max-width: 100%;
+        min-height: 125px;
+    }
+}
+
+
+/* =====================================================
+   MOBILE RESPONSIVE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .trade-relations-section {
+        padding: 40px 5% 50px;
+    }
+
+    .trade-card-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+    .trade-feature-card {
+        grid-column: auto;
+        min-height: 280px;
+        border-radius: 20px;
+    }
+
+    .trade-feature-content {
+        left: 20px;
+        bottom: 22px;
+        max-width: calc(100% - 90px);
+    }
+
+    .trade-feature-content h2 {
+        font-size: 29px;
+    }
+
+    .trade-feature-arrow {
+        width: 46px;
+        height: 46px;
+        right: 17px;
+        bottom: 17px;
+    }
+
+    .trade-feature-arrow svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .trade-small-card {
+        min-height: 190px;
+        border-radius: 18px;
+    }
+
+    .trade-card-content {
+        width: 75%;
+        padding: 18px;
+    }
+
+    .trade-icon {
+        width: 36px;
+        height: 36px;
+        margin-bottom: 8px;
+    }
+
+    .trade-card-content h3 {
+        font-size: 20px;
+        margin-bottom: 7px;
+    }
+
+    .trade-card-content p {
+        font-size: 14px;
+    }
+
+
+    /* Bottom heading */
+
+    .trade-bottom-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+        margin-top: 32px;
+    }
+
+    .trade-bottom-heading {
+        padding: 0;
+    }
+
+    .trade-eyebrow {
+        gap: 14px;
+        margin-bottom: 17px;
+    }
+
+    .trade-eyebrow span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .trade-eyebrow i {
+        flex-basis: 65px;
+        width: 65px;
+    }
+
+    .trade-bottom-heading h2 {
+        font-size: clamp(28px, 8vw, 36px);
+        line-height: 1.2;
+    }
+
+
+    /* Stay updated */
+
+    .trade-update-card {
+        min-height: 110px;
+        padding: 18px 15px;
+        gap: 12px;
+        border-radius: 16px;
+    }
+
+    .trade-update-icon {
+        flex-basis: 38px;
+        width: 38px;
+        height: 38px;
+    }
+
+    .trade-update-text h3 {
+        font-size: 19px;
+    }
+
+    .trade-update-text p {
+        font-size: 13px;
+    }
+
+    .trade-update-arrow {
+        flex-basis: 42px;
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+    }
+
+    .trade-update-arrow svg {
+        width: 21px;
+        height: 21px;
+    }
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+
+    .trade-feature-content h2 {
+        font-size: 25px;
+    }
+
+    .trade-card-content {
+        width: 80%;
+        padding: 15px;
+    }
+
+    .trade-eyebrow i {
+        flex-basis: 45px;
+        width: 45px;
+    }
+
+    .trade-update-card {
+        gap: 9px;
+        padding: 15px 12px;
+    }
+
+    .trade-update-icon {
+        flex-basis: 32px;
+        width: 32px;
+        height: 32px;
+    }
+
+    .trade-update-text h3 {
+        font-size: 17px;
+    }
+
+    .trade-update-text p {
+        font-size: 12px;
+    }
+
+    .trade-update-arrow {
+        flex-basis: 36px;
+        width: 36px;
+        height: 38px;
+    }
+}
+
+
+/* =====================================================
+   REDUCED MOTION ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .trade-relations-section .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .trade-feature-card img,
+    .trade-small-card img,
+    .trade-feature-arrow,
+    .trade-update-card,
+    .trade-update-arrow {
+        transition: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   KITC - SECTOR COLLABORATION
+========================================= */
+
+.kitc-sectors {
+    --kitc-navy: #10233F;
+    --kitc-burgundy: #921B2A;
+    --kitc-grey: #606B7A;
+    --kitc-border: #E7E9ED;
+
+    width: 100%;
+    padding: 95px 5%;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+.kitc-sector-container {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.kitc-sector-heading {
+    text-align: center;
+    margin: 0 auto 52px;
+    max-width: 850px;
+}
+
+.kitc-sector-label {
+    display: inline-block;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--kitc-burgundy);
+    margin-bottom: 13px;
+}
+
+.kitc-sector-heading h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--kitc-navy);
+    margin: 0 0 15px;
+}
+
+.kitc-sector-heading h2 span {
+    color: var(--kitc-burgundy);
+}
+
+.kitc-sector-heading p {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--kitc-grey);
+    margin: 0;
+}
+
+/* =========================================
+   CARD GRID
+========================================= */
+
+.kitc-sector-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* =========================================
+   COMMON CARD
+========================================= */
+
+.kitc-sector-card {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    min-height: 300px;
+    overflow: hidden;
+
+    background: #FFFFFF;
+    border: 1px solid var(--kitc-border);
+    border-radius: 19px;
+
+    box-shadow: 0 8px 24px rgba(16, 35, 63, 0.07);
+
+    transition:
+        transform 0.45s cubic-bezier(.2,.7,.2,1),
+        box-shadow 0.45s ease,
+        border-color 0.45s ease;
+}
+
+.kitc-sector-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(146, 27, 42, 0.3);
+    box-shadow: 0 18px 38px rgba(16, 35, 63, 0.14);
+}
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.kitc-sector-image {
+    position: relative;
+    overflow: hidden;
+    min-width: 0;
+    background: #E9EDF2;
+}
+
+.kitc-sector-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition:
+        transform 0.75s cubic-bezier(.2,.7,.2,1),
+        filter 0.5s ease;
+}
+
+.kitc-sector-card:hover .kitc-sector-image img {
+    transform: scale(1.075);
+}
+
+/* =========================================
+   CARD 01 - IMAGE LEFT
+========================================= */
+
+.sector-card-1 .kitc-sector-image {
+    width: 47%;
+    min-height: 300px;
+    border-right: 6px solid var(--kitc-burgundy);
+}
+
+.sector-card-1 .kitc-sector-info {
+    width: 53%;
+}
+
+/* =========================================
+   CARD 02 - IMAGE TOP
+========================================= */
+
+.sector-card-2 {
+    flex-direction: column;
+}
+
+.sector-card-2 .kitc-sector-image {
+    width: 100%;
+    height: 160px;
+    flex: none;
+    border-bottom: 5px solid var(--kitc-burgundy);
+}
+
+.sector-card-2 .kitc-sector-info {
+    flex: 1;
+    min-height: 140px;
+}
+
+/* =========================================
+   CARD 03 - IMAGE LEFT
+========================================= */
+
+.sector-card-3 .kitc-sector-image {
+    width: 47%;
+    min-height: 300px;
+}
+
+.sector-card-3 .kitc-sector-info {
+    width: 53%;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.kitc-sector-info {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 25px 22px;
+    background: #FFFFFF;
+    min-width: 0;
+}
+
+.kitc-sector-info h3 {
+    font-family: "Roboto", sans-serif;
+    font-size: 21px;
+    line-height: 1.25;
+    font-weight: 800;
+    color: var(--kitc-navy);
+    margin: 0 0 14px;
+}
+
+.kitc-sector-info p {
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    line-height: 1.65;
+    color: #303945;
+    margin: 0;
+}
+
+.kitc-card-line {
+    display: block;
+    width: 45px;
+    height: 4px;
+    flex: none;
+    background: var(--kitc-burgundy);
+    border-radius: 2px;
+    margin-bottom: 15px;
+    transition: width 0.4s ease;
+}
+
+.kitc-sector-card:hover .kitc-card-line {
+    width: 65px;
+}
+
+/* =========================================
+   ICONS
+========================================= */
+
+.kitc-sector-icon {
+    width: 53px;
+    height: 53px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: none;
+    margin-bottom: 17px;
+
+    transition:
+        transform 0.4s ease,
+        background 0.4s ease,
+        color 0.4s ease;
+}
+
+.kitc-sector-icon svg {
+    width: 35px;
+    height: 35px;
+}
+
+.burgundy-icon {
+    color: var(--kitc-burgundy);
+    background: #FBF4F5;
+}
+
+.navy-icon {
+    color: var(--kitc-navy);
+    background: #F1F4F8;
+}
+
+.kitc-sector-card:hover .kitc-sector-icon {
+    transform: translateY(-4px);
+}
+
+.kitc-sector-number {
+    position: absolute;
+    right: 15px;
+    bottom: 12px;
+    font-family: "Roboto", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #A7ADB7;
+}
+
+/* =========================================
+   HORIZONTAL INFO - CARD 02 & 06
+========================================= */
+
+.horizontal-info {
+    flex-direction: row;
+    align-items: center;
+    gap: 17px;
+    padding: 22px;
+}
+
+.horizontal-info .kitc-sector-icon {
+    width: 53px;
+    height: 62px;
+    margin: 0;
+    border-right: 2px solid var(--kitc-burgundy);
+    padding-right: 13px;
+}
+
+.horizontal-info .kitc-sector-icon svg {
+    width: 34px;
+    height: 34px;
+}
+
+.kitc-sector-text {
+    min-width: 0;
+}
+
+.kitc-sector-text h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.horizontal-info .kitc-sector-number {
+    right: 13px;
+    bottom: 8px;
+}
+
+/* =========================================
+   CARD 04 - NAVY DESIGN
+========================================= */
+
+.sector-card-4 {
+    background: var(--kitc-navy);
+    padding: 22px;
+    align-items: center;
+    gap: 13px;
+    border-color: var(--kitc-navy);
+}
+
+.sector-card-4 .dark-info {
+    flex: 1;
+    padding: 5px 8px;
+    background: transparent;
+    color: #FFFFFF;
+}
+
+.dark-info h3 {
+    color: #FFFFFF;
+    font-size: 23px;
+}
+
+.dark-info p {
+    color: #E1E7EF;
+}
+
+.dark-info .kitc-card-line {
+    background: #D43C4E;
+}
+
+.light-icon {
+    color: #FFFFFF;
+    background: transparent;
+}
+
+.dark-info .kitc-sector-number {
+    color: rgba(255,255,255,0.45);
+}
+
+.sector-card-4 .inset-image {
+    width: 43%;
+    height: 85%;
+    min-height: 230px;
+    border: 3px solid rgba(255,255,255,0.8);
+    border-radius: 15px;
+}
+
+.sector-card-4:hover {
+    border-color: #243D60;
+}
+
+/* =========================================
+   CARD 05 - BURGUNDY SIDE PANEL
+========================================= */
+
+.sector-card-5 {
+    align-items: stretch;
+}
+
+.kitc-sector-side {
+    width: 17%;
+    min-width: 62px;
+    background: var(--kitc-burgundy);
+    color: #FFFFFF;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8px;
+}
+
+.kitc-sector-side .kitc-sector-icon {
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.kitc-sector-side-number {
+    font-size: 12px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.7);
+}
+
+.academic-info {
+    width: 43%;
+    padding: 20px 15px;
+}
+
+.academic-info h3 {
+    font-size: 20px;
+}
+
+.academic-image {
+    width: 40%;
+    min-height: 300px;
+}
+
+/* =========================================
+   CARD 06 - IMAGE TOP
+========================================= */
+
+.sector-card-6 {
+    flex-direction: column;
+}
+
+.sector-card-6 .kitc-sector-image {
+    width: 100%;
+    height: 160px;
+    flex: none;
+    border-bottom: 5px solid var(--kitc-burgundy);
+}
+
+.sector-card-6 .kitc-sector-info {
+    min-height: 140px;
+    flex: 1;
+}
+
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
+.sector-reveal {
+    opacity: 0;
+    transform: translateY(32px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s cubic-bezier(.2,.7,.2,1);
+}
+
+.sector-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered card animation */
+
+.kitc-sector-card:nth-child(1) {
+    transition-delay: 0.05s;
+}
+
+.kitc-sector-card:nth-child(2) {
+    transition-delay: 0.13s;
+}
+
+.kitc-sector-card:nth-child(3) {
+    transition-delay: 0.21s;
+}
+
+.kitc-sector-card:nth-child(4) {
+    transition-delay: 0.29s;
+}
+
+.kitc-sector-card:nth-child(5) {
+    transition-delay: 0.37s;
+}
+
+.kitc-sector-card:nth-child(6) {
+    transition-delay: 0.45s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   KITC - FROM CONNECT TO COLLABORATION
+========================================== */
+
+.kitc-journey {
+    --journey-navy: #10233F;
+    --journey-red: #A20E2C;
+    --journey-red-dark: #921B2A;
+    --journey-line: #D9DDE3;
+
+    width: 100%;
+    padding: 85px 5%;
+    background: #FFFFFF;
+    overflow: hidden;
+    font-family: "Roboto", sans-serif;
+}
+
+.kitc-journey *,
+.kitc-journey *::before,
+.kitc-journey *::after {
+    box-sizing: border-box;
+}
+
+.kitc-journey-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   HEADING
+========================================== */
+
+.kitc-journey-heading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 85px;
+    text-align: center;
+}
+
+.kitc-journey-heading h2 {
+    color: var(--journey-navy);
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(32px, 3.5vw, 48px);
+    font-weight: 600;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.kitc-journey-heading h2 span {
+    color: var(--journey-red);
+}
+
+.journey-heading-line {
+    display: block;
+    width: 55px;
+    height: 2px;
+    flex: none;
+    background: var(--journey-red);
+}
+
+/* ==========================================
+   HORIZONTAL JOURNEY FLOW
+========================================== */
+
+.kitc-journey-flow {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+    gap: 20px;
+}
+
+/* Straight connector */
+
+.journey-connector {
+    position: absolute;
+    top: 57px;
+    left: 12.5%;
+    width: 75%;
+    height: 2px;
+    background: var(--journey-line);
+    z-index: 0;
+    overflow: hidden;
+}
+
+.journey-connector-progress {
+    display: block;
+    width: 0;
+    height: 100%;
+    background: var(--journey-red);
+    transition: width 1.8s cubic-bezier(.2,.7,.2,1);
+}
+
+.kitc-journey.is-active .journey-connector-progress {
+    width: 100%;
+}
+
+/* ==========================================
+   EACH STEP
+========================================== */
+
+.journey-step {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    text-align: center;
+    cursor: default;
+}
+
+/* ==========================================
+   ICON CIRCLE
+========================================== */
+
+.journey-icon-wrap {
+    width: 118px;
+    height: 118px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 8px;
+
+    background: #FFFFFF;
+    border: 1px solid #F0F1F3;
+    border-radius: 50%;
+
+    box-shadow:
+        0 8px 18px rgba(16, 35, 63, 0.10),
+        0 15px 28px rgba(16, 35, 63, 0.06);
+
+    transition:
+        transform .45s cubic-bezier(.2,.7,.2,1),
+        box-shadow .45s ease;
+}
+
+.journey-icon-circle {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #FFFFFF;
+    background: linear-gradient(
+        145deg,
+        #B40F32,
+        #921B2A
+    );
+
+    border-radius: 50%;
+
+    transition:
+        transform .45s ease,
+        background .45s ease;
+}
+
+.journey-icon-circle svg {
+    width: 57px;
+    height: 57px;
+    transition: transform .45s ease;
+}
+
+/* ==========================================
+   STEP TEXT
+========================================== */
+
+.journey-step-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.journey-step-number {
+    display: none;
+}
+
+.journey-step-content h3 {
+    color: var(--journey-navy);
+    font-family: "Roboto", sans-serif;
+    font-size: clamp(20px, 2vw, 27px);
+    font-weight: 800;
+    line-height: 1.3;
+    min-height: 70px;
+    margin: 0 0 15px;
+    transition: color .3s ease;
+}
+
+.journey-step-underline {
+    width: 75px;
+    height: 5px;
+    display: block;
+    background: var(--journey-red);
+    border-radius: 2px;
+    transition:
+        width .4s ease,
+        background .4s ease;
+}
+
+/* ==========================================
+   INTERACTIVE HOVER
+========================================== */
+
+.journey-step:hover .journey-icon-wrap {
+    transform: translateY(-9px);
+    box-shadow:
+        0 14px 28px rgba(16, 35, 63, 0.14),
+        0 20px 38px rgba(146, 27, 42, 0.10);
+}
+
+.journey-step:hover .journey-icon-circle {
+    background: var(--journey-navy);
+}
+
+.journey-step:hover .journey-icon-circle svg {
+    transform: scale(1.12);
+}
+
+.journey-step:hover h3 {
+    color: var(--journey-red);
+}
+
+.journey-step:hover .journey-step-underline {
+    width: 105px;
+}
+
+/* ==========================================
+   SEQUENTIAL REVEAL ANIMATION
+========================================== */
+
+.journey-reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition:
+        opacity .75s ease,
+        transform .75s cubic-bezier(.2,.7,.2,1);
+}
+
+.journey-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.journey-step:nth-child(2) {
+    transition-delay: .15s;
+}
+
+.journey-step:nth-child(3) {
+    transition-delay: .35s;
+}
+
+.journey-step:nth-child(4) {
+    transition-delay: .55s;
+}
+
+.journey-step:nth-child(5) {
+    transition-delay: .75s;
+}
+
+/* ==========================================
+   HEADING REVEAL
+========================================== */
+
+.journey-heading-line {
+    transform: scaleX(0);
+    transition: transform .7s ease;
+}
+
+.kitc-journey.is-active .journey-heading-line {
+    transform: scaleX(1);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   KITC COMPACT CTA CARD
+===================================== */
+
+.kitc-cta-section {
+    width: 100%;
+    padding: 45px 4%;
+    background: #FFFFFF;
+    font-family: "Roboto", sans-serif;
+}
+
+.kitc-cta-card {
+    --navy: #10233F;
+    --burgundy: #921B2A;
+
+    position: relative;
+    display: grid;
+    grid-template-columns: 31% minmax(0, 1fr) 14%;
+    align-items: center;
+
+    width: 100%;
+    max-width: 1250px;
+    min-height: 220px;
+    margin: auto;
+
+    background: #FFFFFF;
+    border: 1px solid #E9ECF0;
+    border-radius: 12px;
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(16, 35, 63, .07);
+
+    transition: box-shadow .4s ease,
+                transform .4s ease;
+}
+
+.kitc-cta-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 35px rgba(16, 35, 63, .12);
+}
+
+/* Business image */
+
+.kitc-cta-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.kitc-cta-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform .8s ease;
+}
+
+.kitc-cta-card:hover .kitc-cta-image img {
+    transform: scale(1.05);
+}
+
+/* Content */
+
+.kitc-cta-content {
+    position: relative;
+    z-index: 2;
+    padding: 25px 28px;
+}
+
+.kitc-cta-label {
+    display: block;
+    margin-bottom: 10px;
+
+    color: var(--burgundy);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.kitc-cta-content h2 {
+    max-width: 550px;
+    margin: 0 0 12px;
+
+    color: var(--navy);
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(25px, 2.5vw, 35px);
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.kitc-cta-content p {
+    max-width: 510px;
+    margin: 0 0 17px;
+
+    color: #667181;
+    font-size: 13px;
+    line-height: 1.65;
+}
+
+/* Button */
+
+.kitc-cta-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+
+    min-height: 42px;
+    padding: 0 19px;
+
+    color: #FFFFFF;
+    background: var(--burgundy);
+    border: 1px solid var(--burgundy);
+    border-radius: 5px;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: background .3s ease,
+                transform .3s ease;
+}
+
+.kitc-cta-button svg {
+    width: 18px;
+    height: 18px;
+    transition: transform .3s ease;
+}
+
+.kitc-cta-button:hover {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.kitc-cta-button:hover svg {
+    transform: translateX(4px);
+}
+
+/* Independent globe image */
+
+.kitc-cta-globe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.kitc-cta-globe img {
+    display: block;
+    width: 100%;
+    max-width: 145px;
+    height: auto;
+    object-fit: contain;
+    opacity: .85;
+
+    animation: kitc-globe-motion 7s ease-in-out infinite;
+}
+
+@keyframes kitc-globe-motion {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 900px) {
+
+    .kitc-cta-section {
+        padding: 35px 4%;
+    }
+
+    .kitc-cta-card {
+        grid-template-columns: 30% minmax(0, 1fr) 12%;
+        min-height: 200px;
+    }
+
+    .kitc-cta-image {
+        height: 200px;
+    }
+
+    .kitc-cta-content {
+        padding: 20px;
+    }
+
+    .kitc-cta-content h2 {
+        font-size: 27px;
+    }
+
+    .kitc-cta-content p {
+        font-size: 12px;
+    }
+
+    .kitc-cta-globe img {
+        max-width: 100px;
+    }
+}
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .kitc-cta-section {
+        padding: 25px 5%;
+    }
+
+    .kitc-cta-card {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .kitc-cta-image {
+        height: 175px;
+    }
+
+    .kitc-cta-content {
+        padding: 24px 20px 27px;
+    }
+
+    .kitc-cta-content h2 {
+        font-size: 27px;
+    }
+
+    .kitc-cta-content p {
+        font-size: 12px;
+        line-height: 1.6;
+    }
+
+    .kitc-cta-globe {
+        position: absolute;
+        right: 5px;
+        bottom: 5px;
+        width: 85px;
+        height: 85px;
+        opacity: .15;
+        padding: 5px;
+    }
+
+    .kitc-cta-globe img {
+        max-width: 80px;
+    }
+
+    .kitc-cta-button {
+        position: relative;
+        z-index: 3;
+    }
+}
+
+/* Extra small mobile */
+
+@media (max-width: 380px) {
+
+    .kitc-cta-image {
+        height: 150px;
+    }
+
+    .kitc-cta-content {
+        padding: 20px 16px;
+    }
+
+    .kitc-cta-content h2 {
+        font-size: 24px;
+    }
+
+    .kitc-cta-label {
+        font-size: 9px;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .kitc-cta-card,
+    .kitc-cta-card *,
+    .kitc-cta-card *::before,
+    .kitc-cta-card *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

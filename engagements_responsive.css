@@ -1,0 +1,179 @@
+
+/* =========================================
+   LAPTOP
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .kitc-partnership-banner {
+        height: 255px;
+        grid-template-columns: 31% 38% 31%;
+    }
+
+    .kitc-banner-inner {
+        padding: 15px 20px;
+    }
+
+    .kitc-banner-content h2 {
+        font-size: 29px;
+    }
+
+    .kitc-banner-flags {
+        width: 105px;
+        height: 50px;
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .kitc-partnership-banner {
+        height: 220px;
+        grid-template-columns: 29% 42% 29%;
+    }
+
+    .kitc-banner-content h2 {
+        font-size: 23px;
+    }
+
+    .kitc-banner-inner {
+        padding: 12px 15px;
+    }
+
+    .kitc-banner-flags {
+        width: 90px;
+        height: 44px;
+        margin-bottom: 7px;
+    }
+
+    .kitc-banner-button {
+        min-width: 170px;
+        padding: 10px 12px;
+        font-size: 12px;
+    }
+
+    .kitc-banner-divider {
+        width: 23px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .kitc-partnership-banner {
+        width: calc(100% - 24px);
+        height: auto;
+
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 145px auto;
+
+        margin: 30px auto;
+        border-radius: 15px;
+    }
+
+    /* INDIA IMAGE */
+
+    .kitc-india-image {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    /* KOREA IMAGE */
+
+    .kitc-korea-image {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    /* CENTRE CONTENT BELOW BOTH IMAGES */
+
+    .kitc-banner-content {
+        grid-column: 1 / -1;
+        grid-row: 2;
+
+        min-height: 215px;
+        background: var(--navy);
+    }
+
+    .kitc-banner-divider {
+        display: none;
+    }
+
+    .kitc-banner-inner {
+        padding: 22px 15px 25px;
+    }
+
+    .kitc-banner-flags {
+        width: 110px;
+        height: 50px;
+    }
+
+    .kitc-banner-content h2 {
+        color: #FFFFFF;
+        font-size: 26px;
+        margin-bottom: 17px;
+    }
+
+    .kitc-banner-content h2 span {
+        color: #E8BE70;
+    }
+
+    .kitc-banner-button {
+        background: #FFFFFF;
+        color: var(--burgundy);
+        border-color: #FFFFFF;
+    }
+
+    .kitc-banner-button:hover {
+        background: var(--burgundy);
+        color: #FFFFFF;
+        border-color: var(--burgundy);
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .kitc-partnership-banner {
+        grid-template-rows: 115px auto;
+    }
+
+    .kitc-banner-content {
+        min-height: 205px;
+    }
+
+    .kitc-banner-content h2 {
+        font-size: 23px;
+    }
+
+    .kitc-banner-flags {
+        width: 95px;
+        height: 44px;
+    }
+
+    .kitc-banner-button {
+        min-width: 185px;
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .kitc-banner-image img,
+    .kitc-banner-button,
+    .kitc-banner-button span {
+        transition: none;
+    }
+}

@@ -1,0 +1,1015 @@
+
+/* =========================================
+   LARGE LAPTOPS
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .ki-hero-container {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .ki-bottom-content {
+        grid-template-columns: 2fr 1fr;
+        gap: 15px;
+    }
+
+    .ki-feature-cards {
+        gap: 12px;
+    }
+
+    .ki-feature-card {
+        height: 205px;
+    }
+
+    .ki-card-content h3 {
+        font-size: 16px;
+    }
+
+    .ki-focus-panel {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+/* =========================================
+   TABLETS
+========================================= */
+
+@media (max-width: 900px) {
+
+    .ki-about-hero,
+    .ki-hero-container {
+        min-height: auto;
+    }
+
+    .ki-hero-container {
+        padding: 65px 5% 35px;
+    }
+
+    .ki-hero-content {
+        max-width: 530px;
+    }
+
+    .ki-hero-content h1 {
+        font-size: clamp(42px, 7vw, 60px);
+    }
+
+    .ki-hero-description {
+        font-size: 17px;
+    }
+
+    .ki-bottom-content {
+        grid-template-columns: 1fr;
+        margin-top: 55px;
+    }
+
+    .ki-feature-card {
+        height: 220px;
+    }
+
+    .ki-focus-panel {
+        max-width: 100%;
+        padding: 35px 20px 15px;
+    }
+
+    .ki-focus-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .ki-focus-item {
+        min-height: 110px;
+        border-bottom: none !important;
+    }
+
+    .ki-focus-item:not(:last-child) {
+        border-right: 1px solid #dedbd6;
+    }
+
+    .ki-focus-item:nth-child(odd) {
+        border-right: 1px solid #dedbd6;
+    }
+
+    .ki-enquiry-content {
+        align-items: flex-start;
+    }
+}
+
+/* =========================================
+   MOBILE LANDSCAPE / SMALL TABLETS
+========================================= */
+
+@media (max-width: 600px) {
+
+    .ki-hero-container {
+        padding: 55px 20px 30px;
+    }
+
+    .ki-hero-background {
+        background-position: 60% center;
+    }
+
+    .ki-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(10,15,31,.94),
+            rgba(10,15,31,.73)
+        );
+    }
+
+    .ki-eyebrow {
+        font-size: 14px;
+        margin-bottom: 17px;
+    }
+
+    .ki-hero-content h1 {
+        font-size: 43px;
+        letter-spacing: -1px;
+    }
+
+    .ki-hero-description {
+        font-size: 16px;
+        line-height: 1.55;
+        margin: 20px 0;
+    }
+
+    .ki-hero-buttons {
+        gap: 10px;
+    }
+
+    .ki-btn {
+        min-height: 44px;
+        padding: 0 17px;
+        font-size: 13px;
+        gap: 8px;
+    }
+
+    .ki-bottom-content {
+        margin-top: 45px;
+    }
+
+    .ki-feature-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .ki-feature-card {
+        height: 210px;
+    }
+
+    .ki-card-content h3 {
+        font-size: 19px;
+    }
+
+    .ki-focus-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .ki-focus-item {
+        min-height: 105px;
+    }
+
+    .ki-focus-item:nth-child(odd) {
+        border-right: 1px solid #dedbd6;
+    }
+
+    .ki-focus-item:nth-child(even) {
+        border-right: none;
+    }
+
+    .ki-focus-item:nth-child(-n+2) {
+        border-bottom: 1px solid #dedbd6 !important;
+    }
+
+    .ki-focus-item h3 {
+        font-size: 14px;
+    }
+
+    .ki-enquiry {
+        padding: 35px 20px;
+    }
+
+    .ki-enquiry-content {
+        flex-direction: column;
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+    .ki-enquiry-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .ki-hero-content h1 {
+        font-size: 36px;
+    }
+
+    .ki-hero-description {
+        font-size: 14px;
+    }
+
+    .ki-hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ki-btn {
+        width: 100%;
+    }
+
+    .ki-feature-card {
+        height: 185px;
+    }
+
+    .ki-focus-panel {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .ki-about-hero *,
+    .ki-enquiry * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1200px) {
+
+    .council-about {
+        padding: 75px 4%;
+    }
+
+    .council-about-container {
+        gap: 45px;
+        grid-template-columns: 0.95fr 1.05fr;
+    }
+
+    .council-image-frame {
+        height: 340px;
+    }
+
+    .council-about-content h2 {
+        font-size: 38px;
+    }
+
+    .council-about-content p {
+        font-size: 15px;
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .council-about {
+        padding: 65px 5%;
+    }
+
+    .council-about-container {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .council-visual {
+        max-width: 650px;
+        margin: auto;
+    }
+
+    .council-image-frame {
+        height: 350px;
+    }
+
+    .council-about-content {
+        max-width: 100%;
+    }
+
+    .council-about-content h2 {
+        font-size: 40px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .council-about {
+        padding: 50px 20px;
+    }
+
+    .council-about-container {
+        gap: 35px;
+    }
+
+    .council-visual {
+        padding: 12px 10px;
+    }
+
+    .council-image-frame {
+        height: 260px;
+    }
+
+    .corner-line {
+        width: 55px;
+        height: 55px;
+    }
+
+    .corner-top,
+    .corner-bottom {
+        border-width: 3px;
+    }
+
+    .council-eyebrow {
+        font-size: 12px;
+        gap: 12px;
+        margin-bottom: 15px;
+    }
+
+    .eyebrow-line {
+        width: 45px;
+        height: 2px;
+    }
+
+    .council-about-content h2 {
+        font-size: 31px;
+        line-height: 1.2;
+        margin-bottom: 19px;
+    }
+
+    .council-about-content p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 16px;
+    }
+
+    .council-learn-btn {
+        min-height: 44px;
+        min-width: 150px;
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+    .council-image-frame {
+        height: 220px;
+    }
+
+    .council-about-content h2 {
+        font-size: 27px;
+    }
+
+    .council-about-content p {
+        font-size: 13px;
+    }
+
+    .corner-line {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .council-about *,
+    .council-about *::before,
+    .council-about *::after {
+        transition: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (max-width: 1400px) {
+
+    .commissioner-section {
+        min-height: 700px;
+        padding: 65px 4%;
+    }
+
+    .commissioner-container {
+        grid-template-columns: 32% 1fr;
+        gap: 3%;
+    }
+
+    .commissioner-image {
+        height: 590px;
+    }
+
+    .commissioner-description {
+        font-size: 20px;
+    }
+
+    .commissioner-mission p {
+        font-size: 18px;
+    }
+
+    .commissioner-landmark {
+        width: 42%;
+        height: 260px;
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    .commissioner-section {
+        min-height: auto;
+        padding: 55px 5% 250px;
+    }
+
+    .commissioner-container {
+        grid-template-columns: 34% 1fr;
+        gap: 4%;
+        align-items: center;
+    }
+
+    .commissioner-image {
+        height: 480px;
+        border-radius: 30px;
+    }
+
+    .commissioner-label span {
+        font-size: 18px;
+    }
+
+    .commissioner-label i {
+        width: 75px;
+    }
+
+    .commissioner-content h2 {
+        font-size: 39px;
+    }
+
+    .commissioner-description {
+        font-size: 17px;
+        line-height: 1.55;
+    }
+
+    .commissioner-mission {
+        grid-template-columns: 65px 2px 1fr;
+        gap: 15px;
+        padding: 15px;
+        min-height: 95px;
+        margin: 18px 0 25px;
+    }
+
+    .mission-icon svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .mission-divider {
+        height: 60px;
+    }
+
+    .commissioner-mission p {
+        font-size: 15px;
+    }
+
+    .commissioner-identity h3 {
+        font-size: 30px;
+    }
+
+    .commissioner-identity > span {
+        font-size: 15px;
+        letter-spacing: 2px;
+    }
+
+    .commissioner-button {
+        width: 230px;
+        min-height: 57px;
+        font-size: 18px;
+        margin-top: 20px;
+    }
+
+    .commissioner-landmark {
+        width: 48%;
+        height: 230px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .commissioner-section {
+        min-height: auto;
+        padding: 35px 5% 0;
+        overflow: hidden;
+    }
+
+    .commissioner-container {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 27px;
+    }
+
+    /* Portrait stays first */
+
+    .commissioner-image {
+        width: 100%;
+        max-width: 430px;
+        height: 430px;
+        margin: 0 auto;
+        border-radius: 27px;
+        border-width: 4px;
+    }
+
+    .commissioner-image img {
+        object-position: center top;
+    }
+
+    /* Content */
+
+    .commissioner-content {
+        width: 100%;
+        padding-bottom: 0;
+    }
+
+    .commissioner-label {
+        gap: 12px;
+        margin-bottom: 10px;
+    }
+
+    .commissioner-label span {
+        font-size: 15px;
+    }
+
+    .commissioner-label i {
+        width: 55px;
+        height: 3px;
+    }
+
+    .commissioner-content h2 {
+        font-size: clamp(30px, 8vw, 39px);
+        line-height: 1.12;
+        margin-bottom: 13px;
+    }
+
+    .commissioner-description {
+        font-size: 16px;
+        line-height: 1.65;
+        margin-bottom: 18px;
+    }
+
+    /* Mission box */
+
+    .commissioner-mission {
+        grid-template-columns: 48px 2px 1fr;
+        gap: 12px;
+        min-height: auto;
+        padding: 15px 12px;
+        margin: 18px 0 25px;
+        border-radius: 12px;
+    }
+
+    .mission-icon svg {
+        width: 38px;
+        height: 38px;
+    }
+
+    .mission-divider {
+        height: 65px;
+    }
+
+    .commissioner-mission p {
+        font-size: 14px;
+        line-height: 1.55;
+    }
+
+    /* Name and designation */
+
+    .identity-line {
+        width: 65px;
+        height: 4px;
+        margin-bottom: 12px;
+    }
+
+    .commissioner-identity h3 {
+        font-size: clamp(25px, 7vw, 33px);
+        line-height: 1.2;
+        margin-bottom: 7px;
+    }
+
+    .commissioner-identity > span {
+        font-size: 13px;
+        letter-spacing: 1.7px;
+    }
+
+    /* Button stays directly below designation */
+
+    .commissioner-button {
+        width: 220px;
+        min-height: 55px;
+        padding: 0 22px;
+        margin-top: 20px;
+        font-size: 17px;
+        border-radius: 9px;
+    }
+
+    .button-arrow {
+        font-size: 28px;
+    }
+
+    /* Landmark is below the button, not behind text */
+
+    .commissioner-landmark {
+        position: relative;
+        width: calc(100% + 10%);
+        height: 190px;
+        margin: 20px -5% 0;
+        right: auto;
+        bottom: auto;
+        z-index: 1;
+    }
+
+    .commissioner-landmark img {
+        object-fit: contain;
+        object-position: right bottom;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .commissioner-section {
+        padding-top: 25px;
+    }
+
+    .commissioner-image {
+        height: 360px;
+        max-width: 100%;
+    }
+
+    .commissioner-content h2 {
+        font-size: 29px;
+    }
+
+    .commissioner-description {
+        font-size: 15px;
+    }
+
+    .commissioner-mission {
+        grid-template-columns: 38px 2px 1fr;
+        gap: 9px;
+        padding: 12px 9px;
+    }
+
+    .mission-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .commissioner-mission p {
+        font-size: 13px;
+    }
+
+    .commissioner-identity h3 {
+        font-size: 25px;
+    }
+
+    .commissioner-identity > span {
+        font-size: 11px;
+        letter-spacing: 1.3px;
+    }
+
+    .commissioner-button {
+        width: 200px;
+        min-height: 52px;
+        font-size: 16px;
+    }
+
+    .commissioner-landmark {
+        height: 155px;
+        margin-top: 18px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   LARGE LAPTOPS
+===================================== */
+
+@media (max-width: 1200px) {
+
+    .mvv-section {
+        padding: 55px 3% 170px;
+    }
+
+    .mvv-container {
+        gap: 16px;
+    }
+
+    .mvv-card {
+        min-height: 360px;
+        padding: 27px 18px;
+        border-radius: 28px;
+    }
+
+    .mvv-card > p {
+        font-size: 17px;
+    }
+
+    .mvv-card h2 {
+        font-size: 30px;
+    }
+
+    .value-item {
+        font-size: 15px;
+        gap: 7px;
+    }
+
+    .value-item svg {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .mvv-section {
+        padding: 50px 4% 160px;
+    }
+
+    .mvv-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .mvv-card {
+        min-height: 330px;
+        padding: 25px 18px;
+    }
+
+    .vision-card {
+        grid-column: 1 / -1;
+        grid-row: 1;
+        min-height: 280px;
+    }
+
+    .mission-card {
+        grid-column: 1;
+    }
+
+    .values-card {
+        grid-column: 2;
+    }
+
+    .mvv-card h2 {
+        font-size: 29px;
+    }
+
+    .mvv-card > p {
+        font-size: 16px;
+    }
+
+    .mvv-landmarks {
+        height: 155px;
+    }
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+    .mvv-section {
+        min-height: auto;
+        padding: 38px 18px 145px;
+    }
+
+    .mvv-container {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .mvv-card {
+        grid-column: auto;
+        grid-row: auto;
+        min-height: auto;
+        padding: 27px 22px;
+        border-radius: 24px;
+    }
+
+    .vision-card {
+        grid-column: auto;
+        grid-row: auto;
+        min-height: 260px;
+    }
+
+    .mvv-icon {
+        width: 62px;
+        height: 62px;
+        margin-bottom: 8px;
+    }
+
+    .mvv-card h2 {
+        font-size: 28px;
+    }
+
+    .mvv-line {
+        width: 75px;
+        height: 4px;
+        margin: 12px auto 15px;
+    }
+
+    .mvv-card > p {
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+    .values-grid {
+        row-gap: 17px;
+        column-gap: 8px;
+    }
+
+    .value-item {
+        font-size: 14px;
+        gap: 6px;
+    }
+
+    .value-item svg {
+        width: 31px;
+        height: 31px;
+    }
+
+    .value-wide {
+        grid-column: 1 / -1;
+    }
+
+    .mvv-landmarks {
+        height: 115px;
+    }
+
+    .mvv-landmarks img {
+        object-fit: contain;
+        object-position: right bottom;
+    }
+
+    /* Disable hover movement on touch devices */
+    .mvv-card:hover {
+        transform: none;
+    }
+}
+
+
+/* =====================================
+   SMALL MOBILE
+===================================== */
+
+@media (max-width: 380px) {
+
+    .mvv-section {
+        padding-left: 13px;
+        padding-right: 13px;
+    }
+
+    .mvv-card {
+        padding: 23px 15px;
+    }
+
+    .mvv-card h2 {
+        font-size: 25px;
+    }
+
+    .mvv-card > p {
+        font-size: 15px;
+    }
+
+    .value-item {
+        font-size: 13px;
+    }
+
+    .value-item svg {
+        width: 27px;
+        height: 27px;
+    }
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .mvv-card {
+        transition: none;
+    }
+
+    .mvv-card:hover {
+        transform: none;
+    }
+}

@@ -1,0 +1,1178 @@
+
+/* =========================================
+   KOREA INDIA HERO SECTION
+========================================= */
+
+.ki-about-hero {
+    position: relative;
+    width: 100%;
+    min-height: 680px;
+    overflow: hidden;
+    background: #10172d;
+    color: #fff;
+    font-family: 'Roboto', sans-serif;
+    isolation: isolate;
+}
+
+/* Background image */
+
+.ki-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    background-image: url("055c8bd0-30ac-466b-976a-99449dc6faf5.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    transform: scale(1.01);
+}
+
+.ki-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(10, 15, 31, .96) 0%,
+            rgba(15, 20, 40, .82) 32%,
+            rgba(15, 20, 40, .25) 65%,
+            rgba(10, 15, 31, .12) 100%
+        );
+}
+
+/* Main container */
+
+.ki-hero-container {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 680px;
+    margin: auto;
+    padding: 65px 5% 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Hero content */
+
+.ki-hero-content {
+    max-width: 560px;
+    position: relative;
+    z-index: 2;
+}
+
+.ki-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-bottom: 22px;
+    color: #e8ad27;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.ki-eyebrow i {
+    width: 76px;
+    height: 2px;
+    background: #e8ad27;
+}
+
+.ki-hero-content h1 {
+    margin: 0;
+    color: #fff;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 72px);
+    font-weight: 700;
+    line-height: .99;
+    letter-spacing: -1.5px;
+}
+
+.ki-hero-description {
+    max-width: 490px;
+    margin: 24px 0 25px;
+    color: #f4f2f5;
+    font-size: 19px;
+    line-height: 1.5;
+}
+
+/* Buttons */
+
+.ki-hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+.ki-btn {
+    min-height: 47px;
+    padding: 0 25px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 17px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.ki-btn-primary {
+    color: #fff;
+    background: #bd1538;
+    border: 1px solid #bd1538;
+}
+
+.ki-btn-primary:hover {
+    background: #94112c;
+    transform: translateY(-2px);
+}
+
+.ki-btn-outline {
+    color: #fff;
+    border: 1px solid rgba(255,255,255,.8);
+    background: rgba(255,255,255,.05);
+}
+
+.ki-btn-outline:hover {
+    background: #fff;
+    color: #17213a;
+}
+
+/* =========================================
+   BOTTOM CARDS AND FOCUS PANEL
+========================================= */
+
+.ki-bottom-content {
+    display: grid;
+    grid-template-columns: 2.25fr 1fr;
+    align-items: end;
+    gap: 25px;
+    position: relative;
+    z-index: 3;
+    margin-top: 60px;
+}
+
+/* Three cards */
+
+.ki-feature-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 17px;
+}
+
+.ki-feature-card {
+    position: relative;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 19px;
+    border: 2px solid rgba(255,255,255,.9);
+    text-decoration: none;
+    color: #fff;
+    background: #17213a;
+    box-shadow: 0 12px 25px rgba(0,0,0,.22);
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.ki-feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 30px rgba(0,0,0,.3);
+}
+
+.ki-feature-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+.ki-feature-card:hover img {
+    transform: scale(1.06);
+}
+
+.ki-card-gradient {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(9, 13, 27, .98) 0%,
+        rgba(9, 13, 27, .58) 34%,
+        transparent 75%
+    );
+}
+
+.ki-card-content {
+    position: absolute;
+    bottom: 18px;
+    left: 19px;
+    right: 17px;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.ki-card-content h3 {
+    margin: 0;
+    color: #fff;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.ki-card-icon {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: #fff;
+    color: #a61636;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.ki-card-arrow {
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border: 1.5px solid #fff;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+/* =========================================
+   OUR FOCUS PANEL
+========================================= */
+
+.ki-focus-panel {
+    position: relative;
+    padding: 40px 22px 20px;
+    border-radius: 25px;
+    background: #fffdf9;
+    color: #101c3a;
+    box-shadow: 0 12px 30px rgba(0,0,0,.16);
+}
+
+.ki-focus-heading {
+    position: absolute;
+    top: -19px;
+    left: 50%;
+    transform: translateX(-50%);
+    min-width: 165px;
+    padding: 10px 25px;
+    text-align: center;
+    color: #fff;
+    background: #a91636;
+    border-radius: 30px;
+    font-size: 20px;
+    font-weight: 700;
+    box-shadow: 0 5px 12px rgba(0,0,0,.13);
+}
+
+.ki-focus-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.ki-focus-item {
+    min-height: 102px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px 6px;
+}
+
+.ki-focus-item:nth-child(odd) {
+    border-right: 1px solid #dedbd6;
+}
+
+.ki-focus-item:nth-child(-n+2) {
+    border-bottom: 1px solid #dedbd6;
+}
+
+.ki-focus-icon {
+    width: 43px;
+    height: 43px;
+    margin-bottom: 5px;
+}
+
+.ki-focus-icon svg {
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #ad1737;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.ki-focus-item h3 {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #151b2a;
+}
+
+/* =========================================
+   ENQUIRY SECTION
+========================================= */
+
+.ki-enquiry {
+    width: 100%;
+    padding: 55px 5%;
+    background: #fff;
+}
+
+.ki-enquiry-content {
+    max-width: 1320px;
+    margin: auto;
+    padding: 35px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: #f8f5f2;
+    border-left: 5px solid #a91636;
+    border-radius: 12px;
+}
+
+.ki-enquiry-label {
+    color: #a91636;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ki-enquiry-content h2 {
+    margin: 9px 0;
+    color: #101c3a;
+    font-family: Georgia, serif;
+    font-size: clamp(23px, 3vw, 34px);
+}
+
+.ki-enquiry-content p {
+    margin: 0;
+    color: #555b68;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.ki-enquiry-btn {
+    flex-shrink: 0;
+    padding: 15px 26px;
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    border-radius: 30px;
+    background: #a91636;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.ki-enquiry-btn:hover {
+    background: #7e1028;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   KOREA–INDIA TRADE COUNCIL
+   ABOUT SECTION
+========================================= */
+
+.council-about {
+    width: 100%;
+    padding: 90px 5%;
+    background: #ffffff;
+    overflow: hidden;
+    font-family: 'Roboto', sans-serif;
+}
+
+.council-about-container {
+    max-width: 1400px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 0.95fr 1.15fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* =========================================
+   IMAGE COMPOSITION
+========================================= */
+
+.council-visual {
+    position: relative;
+    width: 100%;
+    padding: 20px 18px;
+}
+
+.council-image-frame {
+    position: relative;
+    width: 100%;
+    height: 390px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    overflow: hidden;
+    background: #f2f2f2;
+    z-index: 2;
+}
+
+.council-image {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.council-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.council-visual:hover .council-image img {
+    transform: scale(1.035);
+}
+
+/* =========================================
+   STRAIGHT CORNER ACCENTS
+========================================= */
+
+.corner-line {
+    position: absolute;
+    width: 95px;
+    height: 95px;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.corner-top {
+    top: 0;
+    left: 0;
+
+    border-top: 4px solid #921b2a;
+    border-left: 4px solid #921b2a;
+}
+
+.corner-bottom {
+    right: 0;
+    bottom: 0;
+
+    border-right: 4px solid #921b2a;
+    border-bottom: 4px solid #921b2a;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.council-about-content {
+    width: 100%;
+    max-width: 690px;
+}
+
+.council-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 19px;
+
+    color: #921b2a;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+}
+
+.eyebrow-line {
+    display: block;
+    width: 65px;
+    height: 3px;
+    background: #921b2a;
+}
+
+.council-about-content h2 {
+    margin: 0 0 25px;
+
+    color: #101c3a;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(34px, 3.2vw, 48px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.8px;
+}
+
+.council-about-content p {
+    margin: 0 0 20px;
+
+    color: #303747;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.75;
+}
+
+/* =========================================
+   LEARN MORE BUTTON
+========================================= */
+
+.council-learn-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+
+    min-width: 165px;
+    min-height: 48px;
+    padding: 0 22px;
+
+    margin-top: 9px;
+
+    color: #921b2a;
+    background: #ffffff;
+
+    border: 1.5px solid #921b2a;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.council-learn-btn:hover {
+    color: #ffffff;
+    background: #921b2a;
+    border-color: #921b2a;
+}
+
+.btn-arrow {
+    font-size: 22px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.council-learn-btn:hover .btn-arrow {
+    transform: translateX(4px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   COMMISSIONER SECTION
+========================================= */
+/* Portrait image container */
+.commissioner-image {
+    overflow: hidden;
+    border-radius: 28px;
+    cursor: pointer;
+}
+
+/* Portrait image */
+.commissioner-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+
+    transform: scale(1);
+    transition: transform 0.6s cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+/* Mouse hover zoom */
+.commissioner-image:hover img {
+    transform: scale(1.07);
+}
+
+/* Mobile: no hover zoom */
+@media (max-width: 768px) {
+    .commissioner-image:hover img {
+        transform: scale(1);
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .commissioner-image img {
+        transition: none;
+    }
+}
+
+.commissioner-section {
+    position: relative;
+    width: 100%;
+    min-height: 760px;
+    padding: 75px 4%;
+
+    background-image: url("India Gate and Korean Palace Gate.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: 48% auto;
+
+    overflow: hidden;
+    font-family: 'Roboto', sans-serif;
+    isolation: isolate;
+}
+
+/* Main content layout */
+
+.commissioner-container {
+    width: 100%;
+    max-width: 1700px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 31% 1fr;
+    gap: 3.5%;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+}
+
+/* =========================================
+   PORTRAIT IMAGE
+========================================= */
+
+.commissioner-image {
+    width: 100%;
+    height: 660px;
+    border: 5px solid #ffffff;
+    border-radius: 42px;
+    overflow: hidden;
+    box-shadow: 0 5px 22px rgba(10, 25, 55, 0.13);
+    background: #f4f4f4;
+}
+
+.commissioner-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.commissioner-content {
+    width: 100%;
+    position: relative;
+    z-index: 3;
+    padding-bottom: 10px;
+}
+
+.commissioner-label {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 13px;
+}
+
+.commissioner-label span {
+    color: #a90827;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.commissioner-label i {
+    display: block;
+    width: 125px;
+    height: 4px;
+    background: #a90827;
+}
+
+.commissioner-content h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(38px, 4vw, 66px);
+    line-height: 1.08;
+    font-weight: 700;
+    color: #101b3b;
+    margin: 0 0 18px;
+}
+
+.commissioner-description {
+    max-width: 1050px;
+    color: #111a35;
+    font-size: 23px;
+    line-height: 1.6;
+    font-weight: 400;
+    margin: 0 0 22px;
+}
+
+/* =========================================
+   MISSION BOX
+========================================= */
+
+.commissioner-mission {
+    width: 100%;
+    min-height: 110px;
+    display: grid;
+    grid-template-columns: 115px 2px 1fr;
+    align-items: center;
+    gap: 25px;
+    padding: 18px 25px;
+    margin: 20px 0 35px;
+    background: #fbedf0;
+    border-radius: 17px;
+}
+
+.mission-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b20d2c;
+}
+
+.mission-icon svg {
+    width: 65px;
+    height: 65px;
+}
+
+.mission-divider {
+    width: 2px;
+    height: 72px;
+    background: #b20d2c;
+}
+
+.commissioner-mission p {
+    font-size: 21px;
+    line-height: 1.55;
+    font-weight: 600;
+    font-style: italic;
+    color: #111a35;
+    margin: 0;
+}
+
+/* =========================================
+   COMMISSIONER NAME
+========================================= */
+
+.commissioner-identity {
+    position: relative;
+    z-index: 4;
+}
+
+.identity-line {
+    width: 100px;
+    height: 5px;
+    background: #b20d2c;
+    margin-bottom: 17px;
+}
+
+.commissioner-identity h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(30px, 3vw, 45px);
+    line-height: 1.2;
+    color: #a90827;
+    margin: 0 0 7px;
+}
+
+.commissioner-identity > span {
+    display: block;
+    color: #101b3b;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+/* =========================================
+   LEARN MORE BUTTON
+========================================= */
+
+.commissioner-button {
+    width: 310px;
+    min-height: 70px;
+    margin-top: 28px;
+    padding: 0 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    color: #ffffff;
+    background: #b5092b;
+    border: 1px solid #b5092b;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+    position: relative;
+    z-index: 5;
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.commissioner-button:hover {
+    background: #8f0823;
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px rgba(181, 9, 43, 0.2);
+}
+
+.button-arrow {
+    font-size: 34px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.commissioner-button:hover .button-arrow {
+    transform: translateX(7px);
+}
+
+/* =========================================
+   BOTTOM-RIGHT LANDMARK IMAGE
+========================================= */
+
+.commissioner-landmark {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 43%;
+    height: 300px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.commissioner-landmark img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: contain;
+    object-position: right bottom;
+}
+
+/* =========================================
+   ENTRANCE ANIMATION
+========================================= */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.commissioner-image.reveal {
+    transform: translateX(-30px);
+}
+
+.commissioner-image.reveal.is-visible {
+    transform: translateX(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal,
+    .commissioner-button,
+    .button-arrow {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================
+   MISSION / VISION / VALUES
+===================================== */
+.mvv-section {
+    position: relative;
+    width: 100%;
+    min-height: 680px;
+    padding: 65px 5% 190px;
+    overflow: hidden;
+    isolation: isolate;
+
+    background-image: url("India and Korea Landmark Panorama.png");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 100% auto;
+
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Dotted world map effect */
+.mvv-map-pattern {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    opacity: .45;
+
+    background-image:
+        radial-gradient(circle, #cbd7e8 2px, transparent 2.5px);
+
+    background-size: 12px 12px;
+
+    mask-image:
+        radial-gradient(ellipse at 10% 18%, black 0%, transparent 24%),
+        radial-gradient(ellipse at 90% 18%, black 0%, transparent 24%);
+
+    -webkit-mask-image:
+        radial-gradient(ellipse at 10% 18%, black 0%, transparent 24%),
+        radial-gradient(ellipse at 90% 18%, black 0%, transparent 24%);
+}
+
+/* Card layout */
+
+.mvv-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+/* Individual cards */
+
+.mvv-card {
+    min-height: 390px;
+    padding: 30px 25px;
+    border-radius: 36px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    border: 1px solid rgba(174, 20, 45, .17);
+    background: rgba(255, 255, 255, .96);
+
+    box-shadow: 0 12px 30px rgba(20, 30, 55, .07);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+/* Hover interaction */
+
+.mvv-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 38px rgba(20, 30, 55, .13);
+    border-color: rgba(174, 20, 45, .45);
+}
+
+/* Centre vision card */
+
+.vision-card {
+    background: linear-gradient(145deg, #e71928, #b90019);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 15px 35px rgba(174, 0, 25, .20);
+}
+
+.vision-card:hover {
+    box-shadow: 0 22px 42px rgba(174, 0, 25, .27);
+}
+
+/* Icons */
+
+.mvv-icon {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.mvv-icon svg {
+    width: 100%;
+    height: 100%;
+    stroke: #e00016;
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.vision-card .mvv-icon svg {
+    stroke: #ffffff;
+}
+
+/* Headings */
+
+.mvv-card h2 {
+    margin: 0;
+    color: #101d3a;
+    font-size: clamp(27px, 2.5vw, 39px);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.vision-card h2 {
+    color: #ffffff;
+}
+
+/* Small divider */
+
+.mvv-line {
+    width: 95px;
+    height: 5px;
+    margin: 15px auto 18px;
+    border-radius: 10px;
+    background: #e00016;
+}
+
+.vision-card .mvv-line {
+    background: #ffffff;
+}
+
+/* Description */
+
+.mvv-card > p {
+    max-width: 340px;
+    margin: 0 auto;
+    color: #101d3a;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.vision-card > p {
+    color: #ffffff;
+}
+
+/* Values grid */
+
+.values-grid {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 20px;
+    column-gap: 12px;
+    margin-top: 3px;
+}
+
+.value-item {
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #101d3a;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.value-item svg {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    stroke: #e00016;
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.value-wide {
+    grid-column: 1 / -1;
+    justify-content: center;
+}
+
+/* Bottom landmark artwork */
+
+.mvv-landmarks {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 230px;
+    pointer-events: none;
+}
+
+.mvv-landmarks img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+}

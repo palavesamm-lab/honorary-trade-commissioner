@@ -1,0 +1,1677 @@
+
+/* ==========================================
+   KITC ENGAGEMENTS HERO
+========================================== */
+
+.kitc-hero {
+    position: relative;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.96) 0%,
+            rgba(255, 255, 255, 0.88) 48%,
+            rgba(255, 255, 255, 0.68) 100%
+        ),
+        url("055c8bd0-30ac-466b-976a-99449dc6faf5.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.kitc-hero *,
+.kitc-hero *::before,
+.kitc-hero *::after {
+    box-sizing: border-box;
+}
+.kitc-latest-card {
+    display: block;
+    overflow: hidden;
+    background: #10233F;
+    border: 1px solid #C99A35;
+    border-radius: 12px;
+    color: #FFFFFF;
+    text-decoration: none;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.18);
+}
+
+.kitc-news-image {
+    height: 250px;
+    overflow: hidden;
+    position: relative;
+}
+
+.kitc-news-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.kitc-news-body {
+    padding: 25px;
+    background: #10233F;
+    color: #FFFFFF;
+}
+
+.kitc-news-body h2 {
+    color: #FFFFFF;
+}
+
+.kitc-news-body p {
+    color: #D5DCE6;
+}
+
+.kitc-news-category,
+.kitc-latest-footer {
+    color: #D9B45B;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.kitc-hero-container {
+
+    width: min(1320px, 92%);
+    min-height: 620px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 55px;
+
+    padding: 75px 0;
+
+}
+
+
+/* ==========================================
+   LEFT CONTENT
+========================================== */
+
+.kitc-hero-content {
+
+    position: relative;
+    z-index: 2;
+
+    animation: kitcFadeLeft 0.9s ease both;
+
+}
+
+
+.kitc-eyebrow {
+
+    display: inline-block;
+
+    margin-bottom: 23px;
+
+    color: var(--kitc-burgundy);
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 2.5px;
+
+}
+
+
+.kitc-hero-content h1 {
+
+    margin: 0;
+
+    color: var(--kitc-navy);
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(48px, 5.3vw, 76px);
+
+    font-weight: 700;
+
+    line-height: 1.08;
+
+    letter-spacing: -2px;
+
+}
+
+
+.kitc-hero-content h1 span {
+
+    color: var(--kitc-burgundy);
+
+}
+
+
+.kitc-hero-content h1 strong {
+
+    display: block;
+
+    color: var(--kitc-burgundy);
+
+    font-weight: 700;
+
+}
+
+
+.kitc-hero-description {
+
+    max-width: 510px;
+
+    margin: 25px 0 30px;
+
+    color: #586579;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+}
+
+
+/* ==========================================
+   CTA BUTTONS
+========================================== */
+
+.kitc-hero-actions {
+
+    display: flex;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 14px;
+
+}
+
+
+.kitc-btn-primary,
+.kitc-btn-outline {
+
+    min-height: 51px;
+
+    padding: 0 23px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 15px;
+
+    border-radius: 4px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: all 0.35s ease;
+
+}
+
+
+.kitc-btn-primary {
+
+    color: #ff0000;
+
+    background: var(--kitc-burgundy);
+
+    border: 1px solid var(--kitc-burgundy);
+
+}
+
+
+.kitc-btn-primary:hover {
+
+    color: #000000;
+
+    background: var(--kitc-navy);
+
+    border-color: var(--kitc-navy);
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 25px rgba(16,35,63,0.15);
+
+}
+
+
+.kitc-btn-outline {
+
+    color: var(--kitc-navy);
+
+    background: #ffffff;
+
+    border: 1px solid #cbd2dc;
+
+}
+
+
+.kitc-btn-outline:hover {
+
+    color: #ff0000;
+
+    background: var(--kitc-navy);
+
+    border-color: var(--kitc-navy);
+
+    transform: translateY(-3px);
+
+}
+
+
+.btn-arrow {
+
+    font-size: 18px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.kitc-btn-primary:hover .btn-arrow,
+.kitc-btn-outline:hover .btn-arrow {
+
+    transform: translate(4px, -2px);
+
+}
+
+
+/* ==========================================
+   INDIA - KOREA DETAILS
+========================================== */
+
+.kitc-hero-flags {
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 32px;
+
+    color: #47566c;
+
+    font-size: 13px;
+    font-weight: 700;
+
+}
+
+
+.kitc-hero-flags i {
+
+    width: 1px;
+    height: 18px;
+
+    background: #d5d9e1;
+
+}
+
+
+/* ==========================================
+   RIGHT VISUAL
+========================================== */
+
+.kitc-hero-visual {
+
+    width: 100%;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    animation: kitcFadeRight 1s ease both;
+
+}
+
+
+/* ==========================================
+   LATEST NEWS CARD
+========================================== */
+
+.kitc-latest-card {
+
+    display: block;
+
+    position: relative;
+
+    width: 100%;
+    max-width: 560px;
+
+    overflow: hidden;
+
+    color: #ffffff;
+
+    background: var(--kitc-navy);
+
+    border: 1px solid rgba(201,154,53,0.7);
+
+    border-radius: 9px;
+
+    text-decoration: none;
+
+    box-shadow: 0 18px 45px rgba(16,35,63,0.14);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
+
+}
+
+
+.kitc-latest-card:hover {
+
+    transform: translateY(-7px);
+
+    border-color: var(--kitc-gold);
+
+    box-shadow: 0 25px 55px rgba(16,35,63,0.22);
+
+}
+
+
+/* ==========================================
+   NEWS IMAGE
+========================================== */
+
+.kitc-news-image {
+
+    position: relative;
+
+    width: 100%;
+    height: 235px;
+
+    overflow: hidden;
+
+    background: #e9edf2;
+
+}
+
+
+.kitc-news-image img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    object-position: center;
+
+    transition: transform 0.65s ease;
+
+}
+
+
+.kitc-latest-card:hover .kitc-news-image img {
+
+    transform: scale(1.05);
+
+}
+
+
+/* IMAGE LABEL */
+
+.kitc-image-label {
+
+    position: absolute;
+
+    top: 16px;
+    left: 16px;
+
+    padding: 9px 13px;
+
+    color: #ffffff;
+
+    background: var(--kitc-burgundy);
+
+    border-radius: 3px;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+
+}
+
+
+.kitc-featured-label {
+
+    position: absolute;
+
+    top: 16px;
+    right: 16px;
+
+    padding: 8px 12px;
+
+    color: #ffffff;
+
+    background: rgba(16,35,63,0.92);
+
+    border: 1px solid rgba(255,255,255,0.25);
+
+    border-radius: 3px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+}
+
+
+/* ==========================================
+   NEWS BODY
+========================================== */
+
+.kitc-news-body {
+
+    padding: 26px 30px 27px;
+
+}
+
+
+.kitc-news-category {
+
+    display: block;
+
+    margin-bottom: 13px;
+
+    color: #D9B66B;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    line-height: 1.6;
+
+}
+
+
+.kitc-news-body h2 {
+
+    max-width: 450px;
+
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: Georgia, serif;
+
+    font-size: clamp(23px, 2.4vw, 31px);
+
+    font-weight: 700;
+
+    line-height: 1.35;
+
+}
+
+
+.kitc-news-body p {
+
+    margin: 13px 0 20px;
+
+    color: #D5DFEA;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+}
+
+
+/* ==========================================
+   COUNTRY META
+========================================== */
+
+.kitc-news-meta {
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+}
+
+
+.kitc-news-meta i {
+
+    width: 1px;
+    height: 15px;
+
+    background: rgba(255,255,255,0.4);
+
+}
+
+
+/* ==========================================
+   CARD FOOTER CTA
+========================================== */
+
+.kitc-latest-footer {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 24px;
+
+    padding-top: 16px;
+
+    border-top: 1px solid rgba(255,255,255,0.2);
+
+    color: #E4BD68;
+
+    font-size: 13px;
+    font-weight: 800;
+
+}
+
+
+.kitc-latest-arrow {
+
+    font-size: 23px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.kitc-latest-card:hover .kitc-latest-arrow {
+
+    transform: translate(5px,-4px);
+
+}
+
+
+/* ==========================================
+   ENTRANCE ANIMATIONS
+========================================== */
+
+@keyframes kitcFadeLeft {
+
+    from {
+        opacity: 0;
+        transform: translateX(-35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+@keyframes kitcFadeRight {
+
+    from {
+        opacity: 0;
+        transform: translateX(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+    .kitc-hero {
+        min-height: 560px;
+    }
+
+    .kitc-hero-container {
+
+        width: 94%;
+
+        min-height: 560px;
+
+        gap: 28px;
+
+        padding: 60px 0;
+
+    }
+
+    .kitc-hero-content h1 {
+
+        font-size: clamp(43px, 5vw, 59px);
+
+    }
+
+    .kitc-hero-description {
+
+        font-size: 14px;
+
+    }
+
+    .kitc-news-image {
+
+        height: 195px;
+
+    }
+
+    .kitc-news-body {
+
+        padding: 23px;
+
+    }
+
+    .kitc-news-body h2 {
+
+        font-size: 24px;
+
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .kitc-hero {
+
+        min-height: auto;
+
+        display: block;
+
+    }
+
+    .kitc-hero-container {
+
+        width: 90%;
+
+        min-height: auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 30px;
+
+        padding: 45px 0 50px;
+
+    }
+
+
+    /* LEFT CONTENT */
+
+    .kitc-hero-content {
+
+        width: 100%;
+
+    }
+
+    .kitc-eyebrow {
+
+        margin-bottom: 16px;
+
+        font-size: 10px;
+
+        letter-spacing: 1.8px;
+
+    }
+
+    .kitc-hero-content h1 {
+
+        font-size: clamp(42px, 10vw, 56px);
+
+        line-height: 1.05;
+
+        letter-spacing: -1.3px;
+
+    }
+
+    .kitc-hero-description {
+
+        margin: 18px 0 23px;
+
+        font-size: 14px;
+
+        line-height: 1.75;
+
+    }
+
+
+    /* BUTTONS */
+
+    .kitc-hero-actions {
+
+        gap: 10px;
+
+    }
+
+    .kitc-btn-primary,
+    .kitc-btn-outline {
+
+        min-height: 46px;
+
+        padding: 0 14px;
+
+        gap: 9px;
+
+        font-size: 11px;
+
+    }
+
+
+    /* COUNTRY DETAILS */
+
+    .kitc-hero-flags {
+
+        margin-top: 23px;
+
+        font-size: 11px;
+
+    }
+
+
+    /* NEWS CARD */
+
+    .kitc-hero-visual {
+
+        width: 100%;
+
+        min-height: auto;
+
+        margin: 0;
+
+    }
+
+    .kitc-latest-card {
+
+        width: 100%;
+
+        max-width: none;
+
+        border-radius: 8px;
+
+    }
+
+    .kitc-news-image {
+
+        height: 200px;
+
+    }
+
+    .kitc-image-label {
+
+        top: 12px;
+
+        left: 12px;
+
+        padding: 8px 10px;
+
+        font-size: 9px;
+
+    }
+
+    .kitc-featured-label {
+
+        top: 12px;
+
+        right: 12px;
+
+        padding: 7px 9px;
+
+        font-size: 8px;
+
+    }
+
+    .kitc-news-body {
+
+        padding: 21px;
+
+    }
+
+    .kitc-news-category {
+
+        font-size: 9px;
+
+    }
+
+    .kitc-news-body h2 {
+
+        font-size: 24px;
+
+    }
+
+    .kitc-news-body p {
+
+        font-size: 12px;
+
+    }
+
+    .kitc-news-meta {
+
+        font-size: 9px;
+
+        gap: 10px;
+
+    }
+
+    .kitc-latest-footer {
+
+        margin-top: 21px;
+
+        padding-top: 14px;
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .kitc-hero-container {
+
+        width: 91%;
+
+        padding: 38px 0 42px;
+
+    }
+
+    .kitc-hero-content h1 {
+
+        font-size: 40px;
+
+    }
+
+    .kitc-hero-actions {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+    .kitc-btn-primary,
+    .kitc-btn-outline {
+
+        width: 100%;
+
+    }
+
+    .kitc-news-image {
+
+        height: 175px;
+
+    }
+
+    .kitc-news-body {
+
+        padding: 17px;
+
+    }
+
+    .kitc-news-body h2 {
+
+        font-size: 21px;
+
+    }
+
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kitc-hero *,
+    .kitc-hero *::before,
+    .kitc-hero *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   KITC PROGRAMS SECTION
+========================================= */
+
+.kitc-programs {
+    --kitc-navy: #10233F;
+    --kitc-burgundy: #921B2A;
+    --kitc-gold: #C99A35;
+    --kitc-text: #242936;
+
+    padding: 90px 5%;
+    background: #FFFFFF;
+    overflow: hidden;
+}
+
+.kitc-programs-container {
+    width: 100%;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.kitc-programs-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 48px;
+}
+
+.kitc-section-label {
+    display: inline-block;
+    color: var(--kitc-burgundy);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.kitc-programs-heading h2 {
+    color: var(--kitc-navy);
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.15;
+    margin: 0 0 14px;
+}
+
+.kitc-programs-heading h2 span {
+    color: var(--kitc-burgundy);
+}
+
+.kitc-programs-heading p {
+    color: #687080;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* PROGRAM GRID */
+
+.kitc-programs-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* PROGRAM CARD */
+
+.kitc-program-card {
+    display: grid;
+    grid-template-columns: minmax(200px, 39%) minmax(0, 1fr);
+    align-items: stretch;
+    gap: 16px;
+
+    min-width: 0;
+    padding: 10px;
+
+    background: #FFFFFF;
+    border: 1px solid #E3E5E9;
+    border-radius: 17px;
+
+    box-shadow: 0 5px 18px rgba(16, 35, 63, 0.07);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.kitc-program-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(201, 154, 53, 0.75);
+    box-shadow: 0 15px 30px rgba(16, 35, 63, 0.12);
+}
+
+/* VIDEO / MEDIA */
+
+.kitc-program-media {
+    position: relative;
+    min-width: 0;
+    min-height: 210px;
+    height: 100%;
+    overflow: hidden;
+
+    background: var(--kitc-navy);
+    border: 3px solid var(--kitc-gold);
+    border-radius: 14px;
+}
+
+.kitc-program-media video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 210px;
+    object-fit: cover;
+    background: #10233F;
+}
+
+/* MEDIA TAG */
+
+.kitc-media-tag {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 2;
+
+    padding: 7px 12px;
+    border-radius: 30px;
+
+    background: var(--kitc-burgundy);
+    color: #FFFFFF;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    pointer-events: none;
+}
+
+/* VIDEO TITLE */
+
+.kitc-media-title {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+
+    padding: 25px 13px 12px;
+
+    color: #FFFFFF;
+    background: linear-gradient(
+        transparent,
+        rgba(7, 21, 43, 0.95)
+    );
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+
+    pointer-events: none;
+}
+
+/* PROGRAM CONTENT */
+
+.kitc-program-content {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px 5px 3px 0;
+}
+
+/* COUNTRY LABEL */
+
+.kitc-program-country {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 9px;
+
+    color: var(--kitc-navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.kitc-program-country span {
+    letter-spacing: 1px;
+}
+
+/* PROGRAM TITLE */
+
+.kitc-program-content h3 {
+    color: var(--kitc-navy);
+    font-family: Arial, sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin: 0 0 4px;
+}
+
+.kitc-featured {
+    display: block;
+    color: var(--kitc-burgundy);
+    font-size: 10px;
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+    margin-bottom: 8px;
+}
+
+/* DESCRIPTION */
+
+.kitc-program-content p {
+    color: #4D5665;
+    font-size: 12px;
+    line-height: 1.55;
+    margin: 0 0 10px;
+}
+
+/* MEDIA COVERAGE */
+
+.kitc-program-content h4 {
+    position: relative;
+    color: var(--kitc-navy);
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    margin: 0 0 9px;
+}
+
+.kitc-program-content h4::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 105px;
+    right: 0;
+    height: 1px;
+    background: var(--kitc-gold);
+}
+
+/* PUBLICATION LINKS */
+
+.kitc-media-links {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 5px;
+    margin-bottom: 11px;
+}
+
+.kitc-media-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 34px;
+    padding: 5px 3px;
+
+    border: 1px solid #E5E5E5;
+    border-radius: 7px;
+
+    background: #FFFFFF;
+    color: var(--kitc-navy);
+
+    font-family: Georgia, serif;
+    font-size: 10px;
+    font-weight: 800;
+    text-align: center;
+    text-decoration: none;
+
+    transition: all 0.25s ease;
+}
+
+.kitc-media-links a:hover {
+    color: #FFFFFF;
+    background: var(--kitc-burgundy);
+    border-color: var(--kitc-burgundy);
+    transform: translateY(-2px);
+}
+
+/* CARD FOOTER */
+
+.kitc-program-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding-top: 9px;
+    border-top: 1px solid var(--kitc-gold);
+
+    color: var(--kitc-burgundy);
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+}
+
+.kitc-program-footer span {
+    color: var(--kitc-gold);
+    font-size: 19px;
+    transition: transform 0.25s ease;
+}
+
+.kitc-program-footer:hover {
+    color: var(--kitc-navy);
+}
+
+.kitc-program-footer:hover span {
+    transform: translateX(5px);
+}
+
+/* =========================================
+   SCROLL REVEAL ANIMATION
+========================================= */
+
+.kitc-program-card {
+    opacity: 0;
+    transform: translateY(25px);
+}
+
+.kitc-program-card.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.kitc-program-card:nth-child(2n).is-visible {
+    transition-delay: 0.08s;
+}
+
+/* =========================================
+   TABLET — 1024px
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .kitc-programs {
+        padding: 75px 4%;
+    }
+
+    .kitc-programs-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .kitc-program-card {
+        grid-template-columns: minmax(220px, 36%) minmax(0, 1fr);
+    }
+
+    .kitc-program-media,
+    .kitc-program-media video {
+        min-height: 230px;
+    }
+
+    .kitc-program-content h3 {
+        font-size: 19px;
+    }
+
+    .kitc-program-content p {
+        font-size: 13px;
+    }
+}
+
+/* =========================================
+   MOBILE — 767px
+========================================= */
+
+@media (max-width: 767px) {
+
+    .kitc-programs {
+        padding: 60px 16px;
+    }
+
+    .kitc-programs-heading {
+        margin-bottom: 30px;
+    }
+
+    .kitc-programs-heading h2 {
+        font-size: 32px;
+    }
+
+    .kitc-programs-heading p {
+        font-size: 13px;
+    }
+
+    .kitc-programs-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .kitc-program-card {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 9px;
+        border-radius: 14px;
+    }
+
+    .kitc-program-media {
+        height: auto;
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+    }
+
+    .kitc-program-media video {
+        height: 100%;
+        min-height: 0;
+        aspect-ratio: 16 / 10;
+    }
+
+    .kitc-media-title {
+        font-size: 16px;
+    }
+
+    .kitc-program-content {
+        padding: 5px 5px 8px;
+    }
+
+    .kitc-program-content h3 {
+        font-size: 18px;
+    }
+
+    .kitc-program-content p {
+        font-size: 13px;
+    }
+
+    .kitc-media-links a {
+        font-size: 10px;
+        min-height: 37px;
+    }
+
+    .kitc-program-footer {
+        font-size: 10px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE — 420px
+========================================= */
+
+@media (max-width: 420px) {
+
+    .kitc-programs {
+        padding: 48px 12px;
+    }
+
+    .kitc-programs-heading h2 {
+        font-size: 28px;
+    }
+
+    .kitc-program-content h3 {
+        font-size: 16px;
+    }
+
+    .kitc-media-links {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .kitc-media-links a {
+        font-size: 10px;
+    }
+
+    .kitc-media-tag {
+        font-size: 8px;
+        padding: 6px 9px;
+    }
+
+    .kitc-media-title {
+        font-size: 14px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    .kitc-program-card,
+    .kitc-program-footer span,
+    .kitc-media-links a {
+        transition: none;
+    }
+
+    .kitc-program-card {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   KITC PARTNERSHIP BANNER
+========================================= */
+
+.kitc-partnership-banner {
+    --navy: #10233F;
+    --burgundy: #921B2A;
+    --gold: #C99A35;
+
+    width: calc(100% - 40px);
+    max-width: 1450px;
+    height: 290px;
+
+    margin: 45px auto;
+
+    display: grid;
+    grid-template-columns: 32% 36% 32%;
+
+    position: relative;
+    overflow: hidden;
+
+    background: #FFFFFF;
+    border: 4px solid #FFFFFF;
+    border-radius: 22px;
+
+    box-shadow: 0 12px 30px rgba(16,35,63,.12);
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SEPARATE COUNTRY IMAGES
+========================================= */
+
+.kitc-banner-image {
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    position: relative;
+}
+
+.kitc-banner-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.kitc-india-image img {
+    object-position: center;
+}
+
+.kitc-korea-image img {
+    object-position: center;
+}
+
+.kitc-partnership-banner:hover
+.kitc-banner-image img {
+    transform: scale(1.04);
+}
+
+/* =========================================
+   CENTRE WHITE PANEL
+========================================= */
+
+.kitc-banner-content {
+    position: relative;
+    z-index: 3;
+
+    min-width: 0;
+    height: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #FFFFFF;
+}
+
+/* CENTRE CONTENT */
+
+.kitc-banner-inner {
+    width: 100%;
+    padding: 20px 28px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+/* =========================================
+   ANGLED DIVIDERS
+========================================= */
+
+
+/* =========================================
+   FLAGS
+========================================= */
+
+.kitc-banner-flags {
+    width: 120px;
+    height: 58px;
+    margin-bottom: 10px;
+}
+
+.kitc-banner-flags img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* =========================================
+   HEADLINE
+========================================= */
+
+.kitc-banner-content h2 {
+    margin: 0 0 18px;
+
+    color: var(--navy);
+
+    font-family: Arial, sans-serif;
+    font-size: clamp(25px, 2.5vw, 36px);
+    font-weight: 800;
+    line-height: 1.12;
+}
+
+.kitc-banner-content h2 span {
+    display: block;
+    color: var(--burgundy);
+}
+
+/* =========================================
+   CTA
+========================================= */
+
+.kitc-banner-button {
+    min-width: 205px;
+    padding: 12px 20px;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+
+    color: #FFFFFF;
+    background: var(--burgundy);
+
+    border: 1px solid var(--burgundy);
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: background .3s ease, transform .3s ease;
+}
+
+.kitc-banner-button span {
+    font-size: 21px;
+    transition: transform .3s ease;
+}
+
+.kitc-banner-button:hover {
+    color: #FFFFFF;
+    background: var(--navy);
+    border-color: var(--navy);
+}
+
+.kitc-banner-button:hover span {
+    transform: translateX(5px);
+}

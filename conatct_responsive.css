@@ -1,0 +1,605 @@
+
+/* ==========================================
+   LARGE LAPTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .kitc-contact-hero {
+        padding: 65px 4% 55px;
+    }
+
+    .kitc-contact-main {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(200px, 0.8fr)
+            minmax(0, 1fr);
+
+        gap: 22px;
+    }
+
+    .kitc-contact-card {
+        padding: 24px 20px;
+    }
+
+    .kitc-contact-card-heading {
+        gap: 12px;
+    }
+
+    .kitc-contact-icon {
+        width: 75px;
+        min-width: 75px;
+        height: 70px;
+    }
+
+    .kitc-contact-icon svg {
+        width: 60px;
+        height: 60px;
+    }
+
+    .kitc-contact-card p {
+        font-size: 15px;
+    }
+
+    .kitc-contact-flags {
+        height: 250px;
+    }
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .kitc-contact-hero {
+        padding: 55px 4% 50px;
+    }
+
+    .kitc-contact-heading {
+        margin-bottom: 35px;
+    }
+
+    .kitc-contact-heading h1 {
+        font-size: 44px;
+        letter-spacing: -1px;
+    }
+
+    .kitc-contact-heading p {
+        font-size: 16px;
+    }
+
+    .kitc-contact-main {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .kitc-contact-visual {
+        grid-column: 1 / -1;
+        grid-row: 1;
+    }
+
+    .kitc-contact-flags {
+        max-width: 300px;
+        height: 230px;
+    }
+
+    .kitc-trade-card {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .kitc-partnership-card {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .kitc-contact-card {
+        padding: 22px 18px;
+    }
+
+    .kitc-contact-card-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .kitc-contact-icon {
+        width: 65px;
+        min-width: 65px;
+        height: 55px;
+
+        padding-right: 0;
+        border-right: none;
+    }
+
+    .kitc-contact-icon svg {
+        width: 55px;
+        height: 55px;
+    }
+
+    .kitc-contact-card h2 {
+        font-size: 21px;
+    }
+
+    .kitc-contact-card p {
+        font-size: 14px;
+    }
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .kitc-contact-hero {
+        padding: 45px 18px 45px;
+    }
+
+    .kitc-contact-heading {
+        margin-bottom: 25px;
+    }
+
+    .kitc-contact-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .kitc-contact-heading h1 {
+        font-size: 34px;
+        line-height: 1.15;
+        letter-spacing: -1px;
+    }
+
+    .kitc-contact-heading p {
+        margin-top: 15px;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .kitc-contact-main {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* FLAGS FIRST */
+
+    .kitc-contact-visual {
+        order: 1;
+        width: 100%;
+    }
+
+    .kitc-contact-flags {
+        max-width: 270px;
+        height: 210px;
+    }
+
+    /* INFORMATION CARDS */
+
+    .kitc-trade-card {
+        order: 2;
+    }
+
+    .kitc-partnership-card {
+        order: 3;
+    }
+
+    .kitc-contact-card {
+        width: 100%;
+        padding: 23px;
+        box-sizing: border-box;
+        border-radius: 20px;
+    }
+
+    .kitc-contact-card-heading {
+        flex-direction: row;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 15px;
+    }
+
+    .kitc-contact-icon {
+        width: 65px;
+        min-width: 65px;
+        height: 65px;
+
+        padding-right: 12px;
+        border-right: 2px solid var(--kitc-gold);
+    }
+
+    .kitc-contact-icon svg {
+        width: 55px;
+        height: 55px;
+    }
+
+    .kitc-contact-card h2 {
+        font-size: 21px;
+    }
+
+    .kitc-contact-card p {
+        font-size: 14px;
+    }
+
+    /* CTA */
+
+    .kitc-contact-action {
+        margin-top: 28px;
+    }
+
+    .kitc-contact-button {
+        min-width: 230px;
+        padding: 14px 23px;
+        font-size: 17px;
+    }
+
+    .kitc-contact-button span {
+        font-size: 25px;
+    }
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .kitc-contact-hero {
+        padding: 38px 13px;
+    }
+
+    .kitc-contact-heading h1 {
+        font-size: 29px;
+    }
+
+    .kitc-contact-heading p {
+        font-size: 14px;
+    }
+
+    .kitc-contact-flags {
+        max-width: 230px;
+        height: 180px;
+    }
+
+    .kitc-contact-card {
+        padding: 18px;
+    }
+
+    .kitc-contact-card-heading {
+        gap: 10px;
+    }
+
+    .kitc-contact-icon {
+        width: 55px;
+        min-width: 55px;
+        height: 55px;
+    }
+
+    .kitc-contact-icon svg {
+        width: 48px;
+        height: 48px;
+    }
+
+    .kitc-contact-card h2 {
+        font-size: 18px;
+    }
+
+    .kitc-contact-card p {
+        font-size: 13px;
+    }
+
+    .kitc-contact-button {
+        min-width: 210px;
+        font-size: 15px;
+    }
+}
+
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .kitc-contact-card,
+    .kitc-contact-button,
+    .kitc-contact-button span {
+        transition: none;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   LAPTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .kitc-contact-page {
+        padding: 30px 3.5% 45px;
+    }
+
+    .kitc-contact-info-grid {
+        gap: 10px;
+    }
+
+    .kitc-info-card {
+        padding: 11px;
+        gap: 9px;
+    }
+
+    .kitc-info-icon {
+        width: 38px;
+        min-width: 38px;
+        height: 38px;
+    }
+
+    .kitc-info-text span {
+        font-size: 11px;
+    }
+
+    .kitc-contact-content-grid {
+        gap: 25px;
+    }
+
+    .kitc-contact-form-card {
+        padding: 17px;
+    }
+
+    .kitc-office-section {
+        grid-template-columns: .85fr 1.15fr;
+    }
+}
+
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+    .kitc-contact-info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kitc-info-card {
+        min-height: 70px;
+    }
+
+    .kitc-contact-content-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .kitc-contact-intro {
+        max-width: 100%;
+    }
+
+    .kitc-enquiry-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 17px;
+    }
+
+    .kitc-contact-form-card {
+        width: 100%;
+    }
+
+    .kitc-office-section {
+        grid-template-columns: 1fr 1.2fr;
+        gap: 18px;
+    }
+
+    .kitc-office-map {
+        height: 220px;
+    }
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .kitc-contact-page {
+        padding: 22px 15px 35px;
+    }
+
+    /* TOP INFORMATION */
+
+    .kitc-contact-info-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+        margin-bottom: 27px;
+    }
+
+    .kitc-info-card {
+        min-height: 75px;
+        padding: 10px;
+        gap: 8px;
+        border-radius: 10px;
+    }
+
+    .kitc-info-icon {
+        width: 34px;
+        min-width: 34px;
+        height: 34px;
+        font-size: 15px;
+    }
+
+    .kitc-info-text strong {
+        font-size: 11px;
+    }
+
+    .kitc-info-text span {
+        font-size: 10px;
+    }
+
+    /* INTRODUCTION */
+
+    .kitc-contact-content-grid {
+        gap: 25px;
+    }
+
+    .kitc-section-title h2 {
+        font-size: 21px;
+    }
+
+    .kitc-contact-intro-text {
+        font-size: 13px;
+    }
+
+    /* ENQUIRY LIST */
+
+    .kitc-enquiry-list {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .kitc-enquiry-item h3 {
+        font-size: 13px;
+    }
+
+    .kitc-enquiry-item p {
+        font-size: 11px;
+    }
+
+    /* FORM */
+
+    .kitc-contact-form-card {
+        padding: 17px 13px;
+        border-radius: 13px;
+    }
+
+    .kitc-form-heading h2 {
+        font-size: 21px;
+    }
+
+    .kitc-form-heading p {
+        font-size: 12px;
+    }
+
+    .kitc-form-row {
+        grid-template-columns: 1fr;
+        gap: 9px;
+    }
+
+    .kitc-input-group input,
+    .kitc-input-group select {
+        height: 45px;
+        font-size: 12px;
+    }
+
+    .kitc-input-group textarea {
+        min-height: 115px;
+    }
+
+    /* OFFICE LOCATION */
+
+    .kitc-office-section {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 15px;
+        border-radius: 13px;
+    }
+
+    .kitc-office-map {
+        height: 220px;
+        grid-row: 1;
+    }
+
+    .kitc-office-details {
+        grid-row: 2;
+    }
+
+    .kitc-office-address {
+        margin: 13px 0 15px;
+    }
+
+    .kitc-map-button {
+        width: 100%;
+    }
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 380px) {
+
+    .kitc-contact-page {
+        padding: 18px 11px 30px;
+    }
+
+    .kitc-contact-info-grid {
+        gap: 7px;
+    }
+
+    .kitc-info-card {
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .kitc-info-icon {
+        width: 29px;
+        min-width: 29px;
+        height: 29px;
+        font-size: 13px;
+    }
+
+    .kitc-info-text strong {
+        font-size: 10px;
+    }
+
+    .kitc-info-text span {
+        font-size: 9px;
+    }
+
+    .kitc-contact-form-card {
+        padding: 14px 10px;
+    }
+
+    .kitc-form-heading h2 {
+        font-size: 19px;
+    }
+
+    .kitc-enquiry-icon {
+        width: 38px;
+        min-width: 38px;
+        height: 38px;
+    }
+
+    .kitc-office-map {
+        height: 190px;
+    }
+}

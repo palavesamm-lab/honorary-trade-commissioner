@@ -1,0 +1,936 @@
+
+/* ==========================================
+   KITC CONTACT HERO
+========================================== */
+
+/* ==========================================
+   KITC CONTACT HERO BACKGROUND
+========================================== */
+
+.kitc-contact-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.94) 0%,
+            rgba(255, 255, 255, 0.82) 48%,
+            rgba(255, 255, 255, 0.55) 100%
+        ),
+        url("t1 (1).jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Soft fade at the bottom */
+
+.kitc-contact-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        180deg,
+        transparent 65%,
+        rgba(255, 255, 255, 0.75) 100%
+    );
+
+    pointer-events: none;
+}
+
+/* Keep hero content above background */
+
+.kitc-contact-hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .kitc-contact-hero {
+        background-position: center;
+        background-image:
+            linear-gradient(
+                rgba(255, 255, 255, 0.86),
+                rgba(255, 255, 255, 0.91)
+            ),
+            url("t1 (1).jpeg");
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .kitc-contact-hero {
+        background-position: center;
+        background-image:
+            linear-gradient(
+                rgba(255, 255, 255, 0.91),
+                rgba(255, 255, 255, 0.94)
+            ),
+            url("t1 (1).jpeg");
+    }
+}
+
+
+/* ==========================================
+   HEADING
+========================================== */
+
+.kitc-contact-heading {
+    max-width: 850px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.kitc-contact-eyebrow {
+    display: inline-block;
+    margin-bottom: 20px;
+
+    color: var(--kitc-navy);
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.kitc-contact-eyebrow::before {
+    content: "";
+    display: inline-block;
+
+    width: 7px;
+    height: 22px;
+
+    margin-right: 12px;
+    vertical-align: middle;
+
+    background: var(--kitc-burgundy);
+    border-radius: 2px;
+}
+
+.kitc-contact-heading h1 {
+    margin: 0;
+
+    color: var(--kitc-navy);
+
+    font-family: Arial, sans-serif;
+    font-size: clamp(38px, 5vw, 68px);
+    font-weight: 800;
+
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+.kitc-contact-heading h1 span {
+    display: block;
+    color: var(--kitc-burgundy);
+}
+
+.kitc-contact-heading p {
+    max-width: 690px;
+    margin: 22px auto 0;
+
+    color: #354158;
+
+    font-size: 19px;
+    line-height: 1.65;
+}
+
+
+/* ==========================================
+   MAIN THREE-COLUMN CONTENT
+========================================== */
+
+.kitc-contact-main {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(250px, 0.85fr)
+        minmax(0, 1fr);
+
+    align-items: center;
+    gap: 35px;
+
+    width: 100%;
+}
+
+
+/* ==========================================
+   FLOATING INFORMATION CARDS
+========================================== */
+
+.kitc-contact-card {
+    min-width: 0;
+    padding: 30px 26px;
+
+    background: #FFFFFF;
+
+    border: 1px solid #E9EAF0;
+    border-radius: 27px;
+
+    box-shadow:
+        0 15px 40px rgba(16, 35, 63, 0.11);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+.kitc-contact-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #E5C9CE;
+
+    box-shadow:
+        0 20px 45px rgba(16, 35, 63, 0.15);
+}
+
+
+/* CARD HEADING */
+
+.kitc-contact-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-bottom: 22px;
+}
+
+.kitc-contact-icon {
+    width: 100px;
+    min-width: 100px;
+    height: 85px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-right: 15px;
+
+    border-right: 3px solid var(--kitc-gold);
+}
+
+.kitc-contact-icon svg {
+    width: 75px;
+    height: 75px;
+
+    color: var(--kitc-burgundy);
+}
+
+.kitc-contact-card h2 {
+    margin: 0;
+
+    color: var(--kitc-navy);
+
+    font-family: Arial, sans-serif;
+    font-size: clamp(19px, 2vw, 27px);
+    font-weight: 800;
+
+    line-height: 1.3;
+}
+
+
+/* CARD DESCRIPTION */
+
+.kitc-contact-card p {
+    margin: 0;
+
+    color: #3E4659;
+
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   CENTRE FLAGS IMAGE
+========================================== */
+
+.kitc-contact-visual {
+    min-width: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kitc-contact-flags {
+    width: 100%;
+    max-width: 350px;
+    height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kitc-contact-flags img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+}
+
+
+/* ==========================================
+   CTA BUTTON
+========================================== */
+
+.kitc-contact-action {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 35px;
+}
+
+.kitc-contact-button {
+    min-width: 285px;
+    padding: 17px 28px;
+
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+
+    background: var(--kitc-burgundy);
+    color: #FFFFFF;
+
+    border: 2px solid var(--kitc-burgundy);
+    border-radius: 50px;
+
+    font-size: 20px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.kitc-contact-button span {
+    font-size: 30px;
+    line-height: 1;
+
+    transition: transform 0.3s ease;
+}
+
+.kitc-contact-button:hover {
+    background: var(--kitc-navy);
+    border-color: var(--kitc-navy);
+    color: #FFFFFF;
+}
+
+.kitc-contact-button:hover span {
+    transform: translateX(7px);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   KITC CONTACT PAGE
+========================================== */
+
+.kitc-contact-page {
+    --kitc-navy: #10233F;
+    --kitc-burgundy: #921B2A;
+    --kitc-gold: #C99A35;
+    --kitc-text: #30394B;
+    --kitc-muted: #687080;
+    --kitc-border: #E8E8ED;
+    --kitc-soft: #FBF9FA;
+
+    width: 100%;
+    padding: 35px 5% 55px;
+    background: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.kitc-contact-wrapper {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.kitc-contact-page * {
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   TOP INFORMATION CARDS
+========================================== */
+
+.kitc-contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.kitc-info-card {
+    min-width: 0;
+    min-height: 76px;
+    padding: 13px 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    background: #FCFAFB;
+    border: 1px solid #F0E9EB;
+    border-radius: 12px;
+
+    text-decoration: none;
+    color: inherit;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease,
+        border-color .3s ease;
+}
+
+.kitc-info-card:hover {
+    transform: translateY(-4px);
+    border-color: #D9B6BC;
+    box-shadow: 0 9px 22px rgba(16, 35, 63, .08);
+}
+
+.kitc-info-icon {
+    width: 43px;
+    min-width: 43px;
+    height: 43px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--kitc-burgundy);
+    background: #F7ECEE;
+    border-radius: 10px;
+
+    font-size: 18px;
+}
+
+.kitc-info-text {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.kitc-info-text strong {
+    color: var(--kitc-navy);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.kitc-info-text span {
+    color: var(--kitc-text);
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+
+/* ==========================================
+   MAIN CONTENT GRID
+========================================== */
+
+.kitc-contact-content-grid {
+    display: grid;
+    grid-template-columns: .92fr 1.08fr;
+    gap: 35px;
+    align-items: start;
+    margin-bottom: 30px;
+}
+
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.kitc-section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 13px;
+}
+
+.kitc-section-title > span {
+    width: 5px;
+    height: 24px;
+    flex-shrink: 0;
+    background: var(--kitc-burgundy);
+    border-radius: 3px;
+}
+
+.kitc-section-title h2 {
+    margin: 0;
+    color: var(--kitc-navy);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+
+/* ==========================================
+   LEFT INTRODUCTION
+========================================== */
+
+.kitc-contact-intro {
+    padding: 5px 0;
+}
+
+.kitc-contact-intro-text {
+    margin: 0 0 20px;
+    color: var(--kitc-text);
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+
+/* ==========================================
+   ENQUIRY CATEGORY LIST
+========================================== */
+
+.kitc-enquiry-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.kitc-enquiry-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.kitc-enquiry-icon {
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: var(--kitc-burgundy);
+    background: #F8EFF1;
+    border: 1px solid #F0E3E6;
+    border-radius: 10px;
+
+    font-size: 17px;
+
+    transition: all .3s ease;
+}
+
+.kitc-enquiry-item:hover .kitc-enquiry-icon {
+    background: var(--kitc-burgundy);
+    color: #FFFFFF;
+    transform: scale(1.06);
+}
+
+.kitc-enquiry-item h3 {
+    margin: 0 0 3px;
+    color: var(--kitc-navy);
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.kitc-enquiry-item p {
+    margin: 0;
+    color: var(--kitc-muted);
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+
+/* ==========================================
+   CONTACT FORM CARD
+========================================== */
+
+.kitc-contact-form-card {
+    min-width: 0;
+    padding: 20px;
+
+    background: #FFFFFF;
+    border: 1px solid #E5E5EB;
+    border-radius: 16px;
+
+    box-shadow: 0 5px 20px rgba(16, 35, 63, .045);
+}
+
+.kitc-form-heading {
+    margin-bottom: 15px;
+}
+
+.kitc-form-heading h2 {
+    margin: 0 0 5px;
+    color: var(--kitc-navy);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.kitc-form-heading p {
+    margin: 0;
+    color: var(--kitc-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
+   FORM ROWS
+========================================== */
+
+.kitc-contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.kitc-form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+}
+
+
+/* ==========================================
+   INPUT FIELDS
+========================================== */
+
+.kitc-input-group {
+    position: relative;
+    min-width: 0;
+}
+
+.kitc-input-group > i {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+
+    color: var(--kitc-burgundy);
+    font-size: 13px;
+    pointer-events: none;
+}
+
+.kitc-input-group input,
+.kitc-input-group select,
+.kitc-input-group textarea {
+    display: block;
+    width: 100%;
+    min-width: 0;
+
+    padding: 11px 12px 11px 36px;
+
+    color: var(--kitc-navy);
+    background: #FFFFFF;
+
+    border: 1px solid #E1E1E7;
+    border-radius: 8px;
+    outline: none;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    transition:
+        border-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.kitc-input-group input,
+.kitc-input-group select {
+    height: 43px;
+}
+
+.kitc-input-group input::placeholder,
+.kitc-input-group textarea::placeholder {
+    color: #525968;
+    opacity: 1;
+}
+
+.kitc-input-group input:focus,
+.kitc-input-group select:focus,
+.kitc-input-group textarea:focus {
+    border-color: var(--kitc-burgundy);
+    box-shadow: 0 0 0 3px rgba(146, 27, 42, .09);
+}
+
+.kitc-input-group select {
+    appearance: none;
+    cursor: pointer;
+    padding-right: 35px;
+}
+
+.kitc-select-group::after {
+    content: "\f078";
+    position: absolute;
+    top: 50%;
+    right: 13px;
+    transform: translateY(-50%);
+
+    color: var(--kitc-burgundy);
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 11px;
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   MESSAGE FIELD
+========================================== */
+
+.kitc-message-group > i {
+    top: 16px;
+    transform: none;
+}
+
+.kitc-input-group textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.5;
+    padding-top: 12px;
+}
+
+
+/* ==========================================
+   SUBMIT BUTTON
+========================================== */
+
+.kitc-submit-button {
+    width: 100%;
+    min-height: 44px;
+    padding: 12px 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    color: #FFFFFF;
+    background: var(--kitc-burgundy);
+
+    border: 1px solid var(--kitc-burgundy);
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.kitc-submit-button i {
+    transition: transform .3s ease;
+}
+
+.kitc-submit-button:hover {
+    background: var(--kitc-navy);
+    border-color: var(--kitc-navy);
+}
+
+.kitc-submit-button:hover i {
+    transform: translateX(5px);
+}
+
+.kitc-submit-button:disabled {
+    opacity: .65;
+    cursor: wait;
+}
+
+
+/* FORM STATUS */
+
+.kitc-form-status {
+    min-height: 0;
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.kitc-form-status.success {
+    color: #187344;
+}
+
+.kitc-form-status.error {
+    color: var(--kitc-burgundy);
+}
+
+
+/* ==========================================
+   OFFICE LOCATION SECTION
+========================================== */
+
+.kitc-office-section {
+    display: grid;
+    grid-template-columns: .75fr 1.25fr;
+    gap: 25px;
+    align-items: center;
+
+    padding: 20px;
+
+    background: #FFFFFF;
+    border: 1px solid #E6E6EB;
+    border-radius: 15px;
+}
+
+.kitc-office-details {
+    min-width: 0;
+}
+
+.kitc-office-address {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    margin: 15px 0 18px;
+}
+
+.kitc-office-address > i {
+    margin-top: 3px;
+    color: var(--kitc-burgundy);
+    font-size: 20px;
+}
+
+.kitc-office-address h3 {
+    margin: 0 0 5px;
+    color: var(--kitc-navy);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.kitc-office-address p {
+    margin: 0;
+    color: var(--kitc-text);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+
+/* MAP BUTTON */
+
+.kitc-map-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    color: var(--kitc-burgundy);
+    background: #FFFFFF;
+
+    border: 1px solid var(--kitc-burgundy);
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: all .3s ease;
+}
+
+.kitc-map-button:hover {
+    color: #FFFFFF;
+    background: var(--kitc-burgundy);
+}
+
+
+/* ==========================================
+   GOOGLE MAP
+========================================== */
+
+.kitc-office-map {
+    width: 100%;
+    height: 205px;
+    min-width: 0;
+    overflow: hidden;
+
+    background: #F2F3F5;
+    border: 1px solid #E6E6EB;
+    border-radius: 11px;
+}
+
+.kitc-office-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+
+/* ==========================================
+   SCROLL REVEAL ANIMATION
+========================================== */
+
+.kitc-reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition:
+        opacity .7s ease,
+        transform .7s ease;
+}
+
+.kitc-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .kitc-contact-page *,
+    .kitc-contact-page *::before,
+    .kitc-contact-page *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+
+    .kitc-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
