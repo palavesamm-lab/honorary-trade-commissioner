@@ -1,6 +1,12 @@
 
 /* =====================================================
-   GLOBAL RESPONSIVE FIX
+   KITC HEADER - RESPONSIVE CSS
+   Desktop to Mobile
+===================================================== */
+
+
+/* =====================================================
+   GLOBAL RESPONSIVE SETTINGS
 ===================================================== */
 
 *,
@@ -24,8 +30,6 @@ body {
 }
 
 img,
-video,
-iframe,
 svg {
     max-width: 100%;
 }
@@ -37,18 +41,18 @@ a {
 
 
 /* =====================================================
-   LAPTOP - 1400px
+   DESKTOP - 1500px AND BELOW
 ===================================================== */
 
-@media (max-width: 1400px) {
+@media (max-width: 1500px) {
 
     .header-container {
-        width: 96%;
-        gap: 15px;
+        width: 97%;
+        gap: 14px;
     }
 
     .flag-area img {
-        width: 115px;
+        width: 110px;
         height: 95px;
         object-fit: contain;
     }
@@ -63,11 +67,11 @@ a {
 
     .brand-content p {
         font-size: 9px;
-        letter-spacing: 1.5px;
+        letter-spacing: 1.2px;
     }
 
     .navigation {
-        gap: 4px;
+        gap: 5px;
     }
 
     .nav-link {
@@ -85,43 +89,134 @@ a {
     }
 
     .header-cta {
-        padding: 12px 13px;
+        padding: 12px 14px;
         font-size: 12px;
     }
 
     .globe-area img {
         width: 55px;
         height: 55px;
+        object-fit: contain;
     }
+
 }
 
 
 /* =====================================================
-   LARGE LAPTOP - 1200px
+   LAPTOP - 1200px
 ===================================================== */
 
 @media (max-width: 1200px) {
 
     .header-container {
-        padding-left: 25px;
-        padding-right: 25px;
+        width: 98%;
+        padding-left: 20px;
+        padding-right: 20px;
+        gap: 10px;
     }
 
     .flag-area img {
-        max-width: 115px;
+        width: 95px;
+        height: 85px;
+    }
+
+    .brand-divider {
+        margin: 0 8px;
+    }
+
+    .brand-content {
+        min-width: 170px;
     }
 
     .brand-content h1 {
-        font-size: 22px;
+        font-size: 18px;
+    }
+
+    .brand-content p {
+        font-size: 8px;
+        letter-spacing: 1px;
     }
 
     .navigation {
-        gap: 16px;
+        gap: 2px;
     }
 
     .nav-link {
-        font-size: 13px;
+        font-size: 12px;
+        padding: 10px 7px;
     }
+
+    .header-cta {
+        padding: 11px 10px;
+        font-size: 11px;
+    }
+
+    .globe-area img {
+        width: 45px;
+        height: 45px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL LAPTOP - 1024px
+===================================================== */
+
+@media (max-width: 1024px) and (min-width: 901px) {
+
+    .header-container {
+        padding-left: 12px;
+        padding-right: 12px;
+        gap: 7px;
+    }
+
+    .flag-area img {
+        width: 78px;
+        height: 75px;
+    }
+
+    .brand-divider {
+        margin: 0 5px;
+    }
+
+    .brand-content {
+        min-width: 145px;
+    }
+
+    .brand-content h1 {
+        font-size: 15px;
+    }
+
+    .brand-content p {
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    .navigation {
+        gap: 0;
+    }
+
+    .nav-link {
+        font-size: 11px;
+        padding: 9px 5px;
+    }
+
+    .header-cta {
+        padding: 10px 8px;
+        font-size: 10px;
+    }
+
+    .header-cta svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .globe-area img {
+        width: 35px;
+        height: 35px;
+    }
+
 }
 
 
@@ -144,14 +239,15 @@ a {
 
     .header-container {
         position: relative !important;
+
         display: flex;
         align-items: center;
         justify-content: space-between;
 
         width: 100%;
-        min-height: 82px;
+        min-height: 76px;
 
-        padding: 10px 20px;
+        padding: 9px 16px;
         gap: 8px;
 
         overflow: visible !important;
@@ -164,11 +260,12 @@ a {
         flex-shrink: 0;
         display: flex;
         align-items: center;
+        justify-content: center;
     }
 
     .flag-area img {
         display: block;
-        width: 85px;
+        width: 72px;
         height: auto;
         object-fit: contain;
     }
@@ -177,8 +274,8 @@ a {
     /* DIVIDER */
 
     .brand-divider {
-        height: 45px;
-        margin: 0 12px;
+        height: 42px;
+        margin: 0 9px;
         flex-shrink: 0;
     }
 
@@ -192,15 +289,15 @@ a {
     }
 
     .brand-content h1 {
-        font-size: 19px;
+        font-size: 17px;
         line-height: 1.2;
-        overflow-wrap: anywhere;
+        overflow-wrap: normal;
     }
 
     .brand-content p {
-        font-size: 9px;
+        font-size: 8px;
         line-height: 1.4;
-        letter-spacing: 0.5px;
+        letter-spacing: .5px;
     }
 
 
@@ -211,40 +308,50 @@ a {
     }
 
 
-    /* HAMBURGER */
+    /* HAMBURGER BUTTON */
 
     .menu-toggle {
         display: flex !important;
+
         flex-direction: column;
         align-items: center;
         justify-content: center;
         gap: 5px;
 
-        width: 42px;
-        height: 42px;
-        min-width: 42px;
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
 
-        padding: 9px;
-        margin-left: 12px;
+        padding: 8px;
+        margin-left: 8px;
 
         background: #FFFFFF;
         border: 1px solid #E6DADD;
         border-radius: 7px;
 
         cursor: pointer;
+
         position: relative;
         z-index: 100002 !important;
+
         pointer-events: auto !important;
     }
 
     .menu-toggle span {
         display: block;
-        width: 21px;
+        width: 20px;
         height: 2px;
+
         background: #921B2A;
         border-radius: 5px;
-        transition: transform .3s ease, opacity .3s ease;
+
+        transition:
+            transform .3s ease,
+            opacity .3s ease;
     }
+
+
+    /* HAMBURGER ANIMATION */
 
     .menu-toggle.active span:nth-child(1) {
         transform: translateY(7px) rotate(45deg);
@@ -265,19 +372,22 @@ a {
         display: flex !important;
 
         position: absolute !important;
+
         top: 100% !important;
         left: 0 !important;
         right: 0 !important;
 
         width: 100% !important;
         max-width: 100% !important;
-        max-height: calc(100vh - 82px);
+
+        max-height: calc(100vh - 76px);
 
         flex-direction: column !important;
         align-items: stretch !important;
         justify-content: flex-start !important;
 
         gap: 0 !important;
+
         margin: 0 !important;
         padding: 12px 20px 20px !important;
 
@@ -333,6 +443,7 @@ a {
         font-weight: 500;
 
         text-decoration: none;
+
         border-bottom: 1px solid #EEEEEE;
     }
 
@@ -343,10 +454,18 @@ a {
     }
 
 
-    /* CTA */
+    /* REMOVE DESKTOP UNDERLINE ON MOBILE */
+
+    .navigation .nav-link::after {
+        display: none !important;
+    }
+
+
+    /* CTA BUTTON */
 
     .navigation .header-cta {
         display: flex !important;
+
         align-items: center;
         justify-content: center;
 
@@ -358,8 +477,8 @@ a {
 
         color: #FFFFFF !important;
         background: #921B2A !important;
-        border-radius: 6px;
 
+        border-radius: 6px;
         text-align: center;
     }
 
@@ -398,7 +517,6 @@ a {
         width: 40px;
         height: 40px;
         min-width: 40px;
-        margin-left: 8px;
     }
 
     .navigation {
@@ -418,18 +536,17 @@ a {
         font-size: 14px;
     }
 
+
     /* HEADER HEIGHT */
 
-    .main-header {
-        height: 65px !important;
-        min-height: 65px !important;
-        padding: 0 !important;
+    .main-header,
+    .header-container {
+        height: 72px !important;
+        min-height: 72px !important;
     }
 
     .header-container {
-        height: 65px !important;
-        min-height: 65px !important;
-        padding: 5px 12px !important;
+        padding: 6px 13px !important;
         gap: 7px;
     }
 
@@ -437,12 +554,12 @@ a {
     /* FLAG */
 
     .flag-area {
-        flex: 0 0 52px;
+        flex: 0 0 58px;
     }
 
     .flag-area img {
-        width: 52px !important;
-        height: 45px !important;
+        width: 58px !important;
+        height: 50px !important;
         object-fit: contain;
     }
 
@@ -450,12 +567,12 @@ a {
     /* DIVIDER */
 
     .brand-divider {
-        height: 38px !important;
-        margin: 0 7px !important;
+        height: 43px !important;
+        margin: 0 8px !important;
     }
 
 
-    /* BRAND NAME */
+    /* BRAND */
 
     .brand-content {
         flex: 1;
@@ -463,39 +580,37 @@ a {
     }
 
     .brand-content h1 {
-        font-size: 14px !important;
+        font-size: 15px !important;
         line-height: 1.2;
         white-space: nowrap;
     }
 
     .brand-content p {
-        font-size: 7px !important;
-        letter-spacing: .3px;
+        font-size: 7.5px !important;
         line-height: 1.3;
+        letter-spacing: .3px;
     }
 
 
     /* HAMBURGER */
 
     .menu-toggle {
-        width: 35px !important;
-        height: 35px !important;
-        min-width: 35px !important;
+        width: 38px !important;
+        height: 38px !important;
+        min-width: 38px !important;
         margin-left: 6px !important;
-        padding: 7px !important;
     }
 
     .menu-toggle span {
-        width: 18px !important;
+        width: 20px !important;
     }
 
 
     /* DROPDOWN */
 
     .navigation {
-        top: 100% !important;
+        max-height: calc(100vh - 72px) !important;
         padding: 10px 15px 18px !important;
-        max-height: calc(100vh - 65px) !important;
     }
 
     .navigation .nav-link {
@@ -521,21 +636,6 @@ a {
         height: auto;
     }
 
-
-    /* COMMON CARD LAYOUTS */
-
-    .hero-cards,
-    .cards-container,
-    .feature-grid {
-        grid-template-columns: minmax(0, 1fr) !important;
-    }
-
-    .hero-card,
-    .feature-card {
-        width: 100%;
-        min-width: 0;
-    }
-
 }
 
 
@@ -547,12 +647,12 @@ a {
 
     .main-header,
     .header-container {
-        height: 60px !important;
-        min-height: 60px !important;
+        height: 68px !important;
+        min-height: 68px !important;
     }
 
     .header-container {
-        padding: 4px 9px !important;
+        padding: 5px 10px !important;
         gap: 5px;
     }
 
@@ -560,19 +660,19 @@ a {
     /* FLAG */
 
     .flag-area {
-        flex-basis: 46px;
+        flex-basis: 52px;
     }
 
     .flag-area img {
-        width: 46px !important;
-        height: 40px !important;
+        width: 52px !important;
+        height: 45px !important;
     }
 
 
     /* DIVIDER */
 
     .brand-divider {
-        height: 34px !important;
+        height: 40px !important;
         margin: 0 6px !important;
     }
 
@@ -580,32 +680,32 @@ a {
     /* BRAND */
 
     .brand-content h1 {
-        font-size: 12px !important;
+        font-size: 13px !important;
     }
 
     .brand-content p {
-        font-size: 6px !important;
+        font-size: 6.5px !important;
     }
 
 
     /* HAMBURGER */
 
     .menu-toggle {
-        width: 33px !important;
-        height: 33px !important;
-        min-width: 33px !important;
+        width: 35px !important;
+        height: 35px !important;
+        min-width: 35px !important;
         margin-left: 5px !important;
     }
 
     .menu-toggle span {
-        width: 17px !important;
+        width: 18px !important;
     }
 
 
     /* DROPDOWN */
 
     .navigation {
-        max-height: calc(100vh - 60px) !important;
+        max-height: calc(100vh - 68px) !important;
         padding-left: 12px !important;
         padding-right: 12px !important;
     }
@@ -619,25 +719,40 @@ a {
 
 @media (max-width: 320px) {
 
+    .main-header,
+    .header-container {
+        height: 64px !important;
+        min-height: 64px !important;
+    }
+
     .header-container {
         padding-left: 7px !important;
         padding-right: 7px !important;
         gap: 4px;
     }
 
+
+    /* FLAG */
+
     .flag-area {
-        flex-basis: 41px;
+        flex-basis: 45px;
     }
 
     .flag-area img {
-        width: 41px !important;
-        height: 36px !important;
+        width: 45px !important;
+        height: 39px !important;
     }
 
+
+    /* DIVIDER */
+
     .brand-divider {
-        height: 31px !important;
+        height: 36px !important;
         margin: 0 5px !important;
     }
+
+
+    /* BRAND */
 
     .brand-content h1 {
         font-size: 11px !important;
@@ -647,17 +762,32 @@ a {
         font-size: 5.5px !important;
     }
 
+
+    /* HAMBURGER */
+
     .menu-toggle {
-        width: 31px !important;
-        height: 31px !important;
-        min-width: 31px !important;
+        width: 32px !important;
+        height: 32px !important;
+        min-width: 32px !important;
+        padding: 6px !important;
+    }
+
+    .menu-toggle span {
+        width: 17px !important;
+    }
+
+
+    /* DROPDOWN */
+
+    .navigation {
+        max-height: calc(100vh - 64px) !important;
     }
 
 }
 
 
 /* =====================================================
-   DESKTOP NAVIGATION RESTORE
+   DESKTOP NAVIGATION RESTORE - 901px AND ABOVE
 ===================================================== */
 
 @media (min-width: 901px) {
@@ -668,6 +798,7 @@ a {
 
     .navigation {
         position: static !important;
+
         display: flex !important;
 
         visibility: visible !important;
@@ -675,14 +806,13 @@ a {
         pointer-events: auto !important;
 
         transform: none !important;
+
         max-height: none !important;
 
         overflow: visible !important;
     }
 
 }
-
-
 
 
 
